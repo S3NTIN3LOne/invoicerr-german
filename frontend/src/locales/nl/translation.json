@@ -1,0 +1,566 @@
+{
+    "clients": {
+        "search": {
+            "placeholder": "Zoek klanten..."
+        },
+        "actions": {
+            "addNew": "Nieuwe klant toevoegen"
+        },
+        "stats": {
+            "active": "Actief",
+            "inactive": "Inactief",
+            "total": "Aantal Klanten"
+        },
+        "emptyState": {
+            "noClients": "Nog geen klanten",
+            "noResults": "Geen klanten gevonden",
+            "startAdding": "Begin met uw eerste klant aan te maken.",
+            "tryDifferentSearch": "Probeer uw zoekopdracht aan te passen."
+        },
+        "list": {
+            "status": {
+                "active": "Actief",
+                "inactive": "Inactief"
+            },
+            "tooltips": {
+                "view": "Bekijk klantgegevens",
+                "edit": "Bewerk klant",
+                "delete": "Verwijder klant"
+            },
+            "description": "Bekijk en onderhoud en al uw klanten in één plaats.",
+            "title": "Alle Klanten"
+        },
+        "upsert": {
+            "title": {
+                "create": "Voeg Nieuwe Klant Toe",
+                "edit": "Bewerk Klant"
+            },
+            "fields": {
+                "contactFirstname": {
+                    "label": "Voornaam",
+                    "placeholder": "Vul voornaam in"
+                },
+                "contactLastname": {
+                    "label": "Achternaam",
+                    "placeholder": "Vul achternaam in"
+                },
+                "name": {
+                    "label": "Bedrijfsnaam",
+                    "placeholder": "Vul bedrijfsnaam in"
+                },
+                "description": {
+                    "label": "Omschrijving",
+                    "placeholder": "Vul bedrijfsomschrijving in"
+                },
+                "currency": {
+                    "label": "Valuta"
+                },
+                "foundedAt": {
+                    "label": "Oprichtingsdatum",
+                    "placeholder": "Selecteer datum van oprichting"
+                },
+                "contactEmail": {
+                    "label": "Email",
+                    "placeholder": "Vul emailadres in"
+                },
+                "contactPhone": {
+                    "label": "Telefoon",
+                    "placeholder": "Vul telefoonnummer in"
+                },
+                "address": {
+                    "label": "Adres",
+                    "placeholder": "Vul adres in"
+                },
+                "postalCode": {
+                    "label": "Postcode",
+                    "placeholder": "Vul postcode in"
+                },
+                "city": {
+                    "label": "Stad",
+                    "placeholder": "Vul stad in"
+                },
+                "type": {
+                    "label": "Type Klant",
+                    "company": "Bedrijf",
+                    "individual": "Individu",
+                    "description": "Selecteer of de klant een individu of bedrijf is"
+                },
+                "country": {
+                    "label": "Land",
+                    "placeholder": "Vul land in"
+                },
+                "addressLine2": {
+                    "label": "Adresregel 2 (Optioneel)"
+                },
+                "state": {
+                    "label": "Staat/Provincie (Optioneel)",
+                    "placeholder": "Voer staat of provincie in"
+                },
+                "legalId": {
+                    "placeholder": "Voer KVK-nummer in",
+                    "label": "KVK-nummer"
+                },
+                "vat": {
+                    "placeholder": "Vul BTW-nummer in (bvb. NL123456789B01)",
+                    "label": "BTW-nummer"
+                }
+            },
+            "validation": {
+                "name": {
+                    "required": "Bedrijfsnaam is verplicht"
+                },
+                "description": {
+                    "maxLength": "Omschrijving moet minder dan 500 karakters tellen",
+                    "required": "Omschrijving is verplicht"
+                },
+                "foundedAt": {
+                    "future": "Opstartdatum kan niet in de toekomst zijn"
+                },
+                "contactFirstname": {
+                    "required": "Voornaam is verplicht"
+                },
+                "contactLastname": {
+                    "required": "Familienaam is verplicht"
+                },
+                "contactPhone": {
+                    "format": "Ongeldig telefoonnummer",
+                    "minLength": "Telefoonnummer moet op zijn minst 8 karakters bevatten"
+                },
+                "contactEmail": {
+                    "required": "Emailadres is verplicht",
+                    "format": "Ongeldig emailadres"
+                },
+                "address": {
+                    "required": "Adres is verplicht"
+                },
+                "postalCode": {
+                    "format": "Postcode is ongeldig"
+                },
+                "city": {
+                    "required": "Stad is verplicht"
+                },
+                "country": {
+                    "required": "Land is verplicht"
+                },
+                "legalId": {
+                    "maxLength": "BSN moet minimaal 50 karakters lang zijn",
+                    "required": "BSN nummer is vereist",
+                    "empty": "BSN nummer mag niet leeg zijn"
+                },
+                "vat": {
+                    "empty": "BTW-nummer kan niet leeg zijn",
+                    "required": "BTW-nummer is verplicht",
+                    "format": "BTW-nummer is ongeldig (vb. FR12345678901)",
+                    "maxLength": "BTW-nummer moet minder dan 15 karakters bevatten"
+                }
+            },
+            "actions": {
+                "cancel": "Annuleren",
+                "create": "Maak een klant aan",
+                "save": "Wijzigingen opslaan",
+                "lookupCompany": "Look up"
+            }
+        },
+        "view": {
+            "title": "Klantgegevens",
+            "description": "Bekijk alle informatie van deze klant.",
+            "fields": {
+                "companyName": "Bedrijfsnaam",
+                "contactPerson": "Contactpersoon",
+                "email": "Email",
+                "phone": "Telefoon",
+                "address": "Adres",
+                "postalCode": "Postcode",
+                "city": "Stad",
+                "country": "Land",
+                "state": "Staat/Provincie",
+                "addressLine2": "Adres Regel 2"
+            }
+        },
+        "delete": {
+            "title": "Verwijder Klant",
+            "description": "Bent u het zeker dat u deze klant wil verwijderen? Dit kan niet ongedaan worden.",
+            "actions": {
+                "cancel": "Annuleren",
+                "delete": "Verwijder Klant"
+            }
+        },
+        "header": {
+            "found": "gevonden",
+            "count": "{{count}} klanten {{found}}",
+            "subtitle": "Onderhoud klantenbestand"
+        }
+    },
+    "quotes": {
+        "search": {
+            "placeholder": "Zoek offertes..."
+        },
+        "actions": {
+            "addNew": "Voeg een nieuwe Offerte toe"
+        },
+        "emptyState": {
+            "noQuotes": "Nog geen offertes",
+            "noResults": "Geen offertes gevonden",
+            "startAdding": "Begin met uw eerste offerte te maken.",
+            "tryDifferentSearch": "Pas uw zoekopdracht aan."
+        },
+        "list": {
+            "status": {
+                "draft": "Ontwerp",
+                "sent": "Verzonden",
+                "expired": "Verlopen",
+                "signed": "Getekend"
+            },
+            "item": {
+                "title": "Offerte {{number}} {{title}}",
+                "client": "Klant",
+                "issued": "Afgegeven",
+                "validUntil": "Geldig tot",
+                "totalHT": "Totaal (excl. BTW)",
+                "totalTTC": "Totaal (incl. BTW)"
+            },
+            "tooltips": {
+                "downloadPdf": "Download PDF",
+                "edit": "Offerte bewerken",
+                "sendSignature": "Verzenden ter ondertekening",
+                "resendSignature": "Opnieuw verzenden ter ondertekening",
+                "createInvoice": "Factuur maken van offerte",
+                "delete": "Verwijder offerte",
+                "view": "Bekijk offerte details"
+            },
+            "actions": {
+                "addNew": "Voeg nieuwe offerte toe"
+            },
+            "messages": {
+                "sendSignatureError": "Offerte voor ondertekening kon niet worden verzonden",
+                "sendSignatureSuccess": "Offerte voor ondertekening succesvol verzonden",
+                "invoiceCreated": "Factuur succesvol aangemaakt op basis van offerte",
+                "invoiceCreateError": "Fout bij het maken van een factuur op basis van de offerte"
+            },
+            "title": "Alle offertes",
+            "description": "Beheer en bekijk al uw offertes in één plaats."
+        },
+        "upsert": {
+            "title": {
+                "create": "Maak nieuwe offerte",
+                "edit": "Pas offerte aan"
+            },
+            "form": {
+                "title": {
+                    "label": "Titel",
+                    "placeholder": "Voer offerte titel in"
+                },
+                "client": {
+                    "label": "Cliënt",
+                    "placeholder": "Selecteer een cliënt",
+                    "errors": {
+                        "required": "Selecteer a.u.b. een cliënt"
+                    },
+                    "noOptions": "Geen cliënten beschikbaar. Maak eerst een cliënt aan."
+                },
+                "currency": {
+                    "label": "Valuta"
+                },
+                "discountRate": {
+                    "label": "Korting (%)",
+                    "errors": {
+                        "min": "Korting kan niet negatief zijn",
+                        "max": "Korting kan niet hoger zijn dan 100%"
+                    }
+                },
+                "validUntil": {
+                    "label": "Geldig tot",
+                    "placeholder": "Selecteer vervaldatum"
+                },
+                "items": {
+                    "name": {
+                        "placeholder": "Naam van het item",
+                        "errors": {
+                            "required": "Naam is vereist"
+                        }
+                    },
+                    "description": {
+                        "hint": "Tip: gebruik **vet** en *cursief* om te benadrukken.",
+                        "errors": {
+                            "required": "Omschrijving is vereist"
+                        }
+                    },
+                    "quantity": {
+                        "placeholder": "Hoeveelheid",
+                        "unit": "stuks",
+                        "errors": {
+                            "required": "Aantal is vereist",
+                            "min": "Aantal moet minstens 1 zijn",
+                            "invalid": "Ongeldige hoeveelheid"
+                        }
+                    },
+                    "unitPrice": {
+                        "placeholder": "Eenheid prijs",
+                        "errors": {
+                            "required": "Eenheidsprijs is vereist",
+                            "min": "Eenheidsprijs moet positief zijn",
+                            "invalid": "Ongeldige eenheidsprijs"
+                        }
+                    },
+                    "vatRate": {
+                        "placeholder": "BTW %",
+                        "errors": {
+                            "required": "BTW percentage is vereist",
+                            "min": "BTW percentage moet positief zijn"
+                        }
+                    }
+                },
+                "notes": {
+                    "label": "Notities",
+                    "placeholder": "Additionele notities of termen"
+                },
+                "paymentMethod": {
+                    "label": "Betaalmethode",
+                    "placeholder": "Selecteer betaalmethode",
+                    "description": "Voorkeur betaalmethode voor deze offerte (bijv. bankoverschrijving, cheque, etc.)"
+                },
+                "paymentDetails": {
+                    "description": "Additionele informatie voor betaling ( zoals IBAN, instructies, etc.)",
+                    "placeholder": "Voer betaalgegevens in",
+                    "label": "Betaalgegevens"
+                }
+            },
+            "actions": {
+                "cancel": "Annuleer",
+                "create": "Nieuwe offerte",
+                "save": "Wijzigingen opslaan"
+            }
+        },
+        "view": {
+            "title": "Offerte {{number}}",
+            "description": "Bekijk alle details van deze offerte.",
+            "status": {
+                "draft": "Concept",
+                "sent": "Verstuurd",
+                "expired": "Verlopen",
+                "signed": "Ondertekend"
+            },
+            "fields": {
+                "title": "Titel",
+                "status": "Status",
+                "createdAt": "Gemaakt",
+                "validUntil": "Geldig tot",
+                "signedAt": "Ondertekend bij",
+                "client": "Klant",
+                "signedBy": "Ondertekend door",
+                "discountRate": "Kortingspercentage",
+                "discountAmount": "Kortingsbedrag",
+                "totalHT": "Totaal (excl. BTW)",
+                "totalVAT": "BTW bedrag",
+                "totalTTC": "Totaal (incl. BTW)"
+            }
+        },
+        "header": {
+            "count": "{{count}} offertes {{found}}",
+            "subtitle": "Beheer uw offertes",
+            "found": "gevonden"
+        },
+        "stats": {
+            "total": "Aantal Offertes",
+            "draft": "Ontwerp",
+            "signed": "Getekend"
+        }
+    },
+    "unavailable": {
+        "title": "Niet beschikbaar op Mobiel/Tablet",
+        "description": "Deze functie is alleen beschikbaar op desktop apparaten voor een optimale gebruikerservaring."
+    },
+    "common": {
+        "finish": "Klaar",
+        "loading": "Laden...",
+        "valueWithCurrency": "{{amount}}{{currency}}",
+        "units": {
+            "year": "Jaar",
+            "month": "Maand",
+            "day": "Dag"
+        },
+        "next": "Volgende",
+        "previous": "Vorige"
+    },
+    "component": {
+        "currency-select": {
+            "placeholder": "Selecteer je valuta",
+            "searchPlaceholder": "Zoek valuta...",
+            "noResults": "Geen valuta gevonden"
+        }
+    },
+    "payments": {
+        "search": {
+            "placeholder": "Zoek bonnen..."
+        },
+        "actions": {
+            "addNew": "Voeg Nieuwe Bon Toe"
+        },
+        "emptyState": {
+            "noPayments": "Nog geen betalingen",
+            "noResults": "Geen bonnen gevonden",
+            "startAdding": "Begin met het maken van je eerste bon.",
+            "tryDifferentSearch": "Pas uw zoekopdracht aan."
+        },
+        "list": {
+            "item": {
+                "title": "Bonnummer {{number}}",
+                "invoice": "Factuur",
+                "totalItemCount": "Totaal aantal items",
+                "totalPaid": "Totaal betaald",
+                "client": "Klant",
+                "validUntil": "Geldig Tot",
+                "issued": "Uitgegeven",
+                "totalTTC": "Totaal (incl. BTW)",
+                "totalHT": "Totaal (excl. BTW)"
+            },
+            "tooltips": {
+                "downloadPdf": "Download PDF",
+                "edit": "Pas bon aan",
+                "sendToClient": "Verstuur naar klant",
+                "delete": "Verwijder bon",
+                "view": "Bekijk bon"
+            },
+            "messages": {
+                "emailSent": "Bon succesvol naar klant verstuurd.",
+                "emailError": "Fout bij versturen bon naar klant."
+            },
+            "actions": {
+                "addNew": "Voeg nieuwe bon toe"
+            },
+            "status": {
+                "signed": "Ondertekend",
+                "sent": "Verzonden",
+                "draft": "Concept"
+            },
+            "description": "Beheers alle bonnen op één plek.",
+            "title": "Alle bonnen"
+        },
+        "upsert": {
+            "title": {
+                "edit": "Pas bonnetje aan",
+                "create": "Maak bon"
+            },
+            "form": {
+                "client": {
+                    "label": "Klant",
+                    "errors": {
+                        "required": "Klant is vereist."
+                    }
+                }
+            }
+        },
+        "stats": {
+            "draft": "Concept",
+            "sent": "Verzonden",
+            "total": "Totale Bonnen",
+            "signed": "Ondertekend"
+        },
+        "header": {
+            "count": "{{count}} bonnen {{found}}",
+            "subtitle": "Beheer je bonnen",
+            "found": "Gevonden"
+        }
+    },
+    "invoices": {
+        "view": {
+            "fields": {
+                "correctsInvoice": "Corrects Invoice",
+                "corrections": "Corrections",
+                "linkedDeposits": "Linked Deposit Invoices",
+                "totalDeposited": "Total Deposited"
+            },
+            "messages": {
+                "cancellationNotAllowed": "Cancellation not allowed"
+            },
+            "actions": {
+                "edit": "Edit Draft",
+                "creditNote": "Credit Note",
+                "correctiveInvoice": "Corrective Invoice",
+                "cancel": "Cancel",
+                "cancelAndReplace": "Cancel & Replace",
+                "send": "Send",
+                "correctSuccess": "Correction issued",
+                "correctError": "Failed to issue correction",
+                "cancelSuccess": "Invoice cancelled",
+                "cancelError": "Failed to cancel invoice",
+                "cancelAndReplaceSuccess": "Invoice cancelled and replaced",
+                "cancelAndReplaceError": "Failed to cancel and replace",
+                "sendSuccess": "Invoice sent",
+                "sendError": "Failed to send invoice",
+                "convertToInvoice": "Convert to Invoice",
+                "convertToInvoiceSuccess": "Proforma converted to invoice",
+                "deposit": "Issue Deposit Invoice"
+            }
+        },
+        "list": {
+            "tooltips": {
+                "creditNote": "Issue credit note",
+                "cancel": "Cancel invoice"
+            },
+            "messages": {
+                "correctSuccess": "Credit note issued",
+                "correctError": "Failed to issue credit note",
+                "cancelSuccess": "Invoice cancelled",
+                "cancelError": "Failed to cancel invoice"
+            }
+        },
+        "deposit": {
+            "title": "Issue Deposit Invoice",
+            "description": "Create a standalone deposit invoice (facture d'acompte).",
+            "form": {
+                "amount": {
+                    "label": "Deposit Amount",
+                    "placeholder": "Enter deposit amount",
+                    "errors": {
+                        "required": "Amount is required",
+                        "min": "Amount must be greater than 0"
+                    }
+                },
+                "notes": {
+                    "placeholder": "Optional notes for the deposit invoice"
+                }
+            },
+            "actions": {
+                "create": "Create Deposit Invoice"
+            },
+            "messages": {
+                "success": "Deposit invoice created",
+                "error": "Failed to create deposit invoice"
+            }
+        }
+    },
+    "recurringInvoices": {
+        "view": {
+            "title": "Recurring Invoice Details",
+            "description": "Overview of this recurring invoice template",
+            "fields": {
+                "client": "Client",
+                "paymentMethod": "Payment Method",
+                "frequency": "Frequency",
+                "nextRun": "Next Run",
+                "lastRun": "Last Run",
+                "generatedCount": "Generated Invoices",
+                "totalHT": "Total (excl. VAT)",
+                "totalVAT": "VAT",
+                "totalTTC": "Total (incl. VAT)",
+                "notes": "Notes",
+                "generatedInvoices": "Generated Invoices"
+            }
+        }
+    },
+    "documents": {
+        "custom": {
+            "receivedInvoiceUpload": {
+                "ocrPending": "Document wordt gelezen… velden worden ingevuld zodra dit klaar is. U kunt alvast beginnen met typen."
+            }
+        }
+    },
+    "auth": {
+        "signup": {
+            "oidc": "Registreet met OIDC.",
+            "oidcLink": "OIDC Registratie"
+        }
+    },
+    "noOptions": "Geen opties beschikbaar. Maak een nieuwe klant aan."
+}

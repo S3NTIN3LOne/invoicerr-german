@@ -1,0 +1,12 @@
+FROM node:24.13.0-bookworm@sha256:1de022d8459f896fff2e7b865823699dc7a8d5567507e8b87b14a7442e07f206 AS frontend-builder
+WORKDIR /app
+COPY frontend/package.json frontend/package-lock.json ./
+RUN npm ci --no-audit --no-fund
+COPY frontend/ ./
+RUN npm run build
+
+# v2.0.0-alpha.6, verified linux/amd64 manifest; original backend and migrations.
+FROM ghcr.io/invoicerr-app/invoicerr@sha256:1152c409bc55cf6b0e98c5dbe592366bebce4ba0b7bc01779591e832dede8bc6
+COPY --from=frontend-builder --chown=0:0 /app/dist/ /usr/share/nginx/html/
+LABEL local.invoicerr.translation.version="v2.0.0-alpha.6-de.1" \
+      local.invoicerr.upstream.revision="a481eae3a33b0b1e85f608cf7ee46b94c4fcf506"

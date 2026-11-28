@@ -1,0 +1,3253 @@
+{
+    "errorBoundary": {
+        "title": "Une erreur est survenue",
+        "description": "Une erreur inattendue s'est produite lors de l'affichage de cette page. Vous pouvez essayer de recharger la page.",
+        "reload": "Recharger la page"
+    },
+    "clients": {
+        "search": {
+            "placeholder": "Rechercher des clients..."
+        },
+        "actions": {
+            "addNew": "Ajouter un nouveau client"
+        },
+        "stats": {
+            "active": "Actifs",
+            "inactive": "Inactifs",
+            "total": "Total des clients"
+        },
+        "emptyState": {
+            "noClients": "Aucun client pour le moment",
+            "noResults": "Aucun client trouvé",
+            "startAdding": "Commencez par créer votre premier client.",
+            "tryDifferentSearch": "Essayez d'ajuster vos termes de recherche."
+        },
+        "list": {
+            "status": {
+                "active": "Actif",
+                "inactive": "Inactif"
+            },
+            "tooltips": {
+                "view": "Voir les détails du client",
+                "edit": "Modifier le client",
+                "delete": "Supprimer le client"
+            },
+            "title": "Tous les clients",
+            "description": "Gérez et consultez tous vos clients en un seul endroit."
+        },
+        "upsert": {
+            "title": {
+                "create": "Ajouter un nouveau client",
+                "edit": "Modifier le client"
+            },
+            "fields": {
+                "contactFirstname": {
+                    "label": "Prénom",
+                    "placeholder": "Saisir le prénom"
+                },
+                "contactLastname": {
+                    "label": "Nom",
+                    "placeholder": "Saisir le nom"
+                },
+                "name": {
+                    "label": "Nom de l'entreprise",
+                    "placeholder": "Saisir le nom de l'entreprise"
+                },
+                "description": {
+                    "label": "Description",
+                    "placeholder": "Saisir la description de l'entreprise"
+                },
+                "currency": {
+                    "label": "Devise"
+                },
+                "foundedAt": {
+                    "label": "Date de création",
+                    "placeholder": "Sélectionner la date de création",
+                    "description": "Date officielle d'immatriculation, remplie automatiquement par la recherche d'entreprise."
+                },
+                "contactEmail": {
+                    "label": "Email",
+                    "placeholder": "Saisir l'adresse email"
+                },
+                "contactPhone": {
+                    "label": "Téléphone",
+                    "placeholder": "Saisir le numéro de téléphone"
+                },
+                "address": {
+                    "label": "Adresse",
+                    "placeholder": "Saisir l'adresse"
+                },
+                "addressLine2": {
+                    "label": "Complément d'adresse (Optionnel)",
+                    "placeholder": "Appartement, étage, bâtiment, etc."
+                },
+                "postalCode": {
+                    "label": "Code postal",
+                    "placeholder": "Saisir le code postal"
+                },
+                "city": {
+                    "label": "Ville",
+                    "placeholder": "Saisir la ville"
+                },
+                "state": {
+                    "label": "État/Province (Optionnel)",
+                    "placeholder": "Saisir l'état ou la province"
+                },
+                "type": {
+                    "label": "Type de client",
+                    "company": "Entreprise",
+                    "individual": "Particulier",
+                    "description": "Sélectionnez si le client est une personne physique (particulier) ou une entreprise"
+                },
+                "country": {
+                    "label": "Pays",
+                    "placeholder": "Saisir le pays"
+                },
+                "identifiers": {
+                    "label": "Identifiants spécifiques au pays"
+                },
+                "peppol": {
+                    "label": "Peppol / Routage électronique (optionnel)"
+                },
+                "peppolEndpointId": {
+                    "helpText": "Laissez vide si ce client n'est pas sur le réseau Peppol",
+                    "label": "Identifiant de point d'accès Peppol",
+                    "placeholder": "ex. 7300010000001"
+                },
+                "peppolSchemeId": {
+                    "label": "Schéma Peppol"
+                },
+                "legalId": {
+                    "label": "SIREN/SIRET",
+                    "placeholder": "Saisir le SIREN/SIRET de l'entreprise"
+                },
+                "vat": {
+                    "label": "Numéro de TVA",
+                    "placeholder": "Saisir le numéro de TVA (ex: FR12345678901)"
+                }
+            },
+            "validation": {
+                "name": {
+                    "required": "Le nom de l'entreprise est requis"
+                },
+                "description": {
+                    "maxLength": "La description doit faire moins de 500 caractères",
+                    "required": "La description est requise"
+                },
+                "foundedAt": {
+                    "future": "La date de création ne peut pas être dans le futur"
+                },
+                "contactFirstname": {
+                    "required": "Le prénom est requis"
+                },
+                "contactLastname": {
+                    "required": "Le nom est requis"
+                },
+                "contactPhone": {
+                    "format": "Le format du numéro de téléphone est invalide",
+                    "minLength": "Le numéro de téléphone doit faire au moins 8 caractères"
+                },
+                "contactEmail": {
+                    "required": "L'email est requis",
+                    "format": "Le format de l'email est invalide"
+                },
+                "address": {
+                    "required": "L'adresse est requise"
+                },
+                "postalCode": {
+                    "format": "Le format du code postal est invalide"
+                },
+                "city": {
+                    "required": "La ville est requise"
+                },
+                "country": {
+                    "required": "Le pays est requis"
+                },
+                "legalId": {
+                    "required": "L'identifiant légal est requis",
+                    "empty": "L'identifiant légal ne peut pas être vide",
+                    "maxLength": "L'identifiant légal doit faire moins de 50 caractères"
+                },
+                "vat": {
+                    "required": "Le numéro de TVA est requis",
+                    "empty": "Le numéro de TVA ne peut pas être vide",
+                    "maxLength": "Le numéro de TVA doit faire moins de 15 caractères",
+                    "format": "Le format du numéro de TVA est invalide (ex: FR12345678901)"
+                }
+            },
+            "actions": {
+                "cancel": "Annuler",
+                "create": "Créer le client",
+                "save": "Enregistrer les modifications",
+                "lookupCompany": "Rechercher"
+            },
+            "messages": {
+                "saveError": "Échec de l'enregistrement du client",
+                "lookupSuccess": "Informations récupérées avec succès.",
+                "lookupNotFound": "Entreprise non trouvée. Vous pouvez saisir les informations manuellement.",
+                "lookupError": "Impossible de contacter l'annuaire des entreprises.",
+                "lookupInvalid": "Le numéro d'identification semble invalide pour ce pays.",
+                "lookupUnavailable": "Aucune consultation de registre n'est disponible pour ce pays."
+            },
+            "quick": {
+                "title": "Nouveau client",
+                "description": "Le nom et le pays suffisent pour l'instant. Le reste peut être complété plus tard, et sera nécessaire avant de valider une facture.",
+                "openFull": "Renseigner tous les détails"
+            }
+        },
+        "view": {
+            "title": "Détails du client",
+            "description": "Consultez toutes les informations pertinentes sur ce client.",
+            "fields": {
+                "companyName": "Nom de l'entreprise",
+                "contactPerson": "Personne de contact",
+                "email": "Email",
+                "phone": "Téléphone",
+                "address": "Adresse",
+                "addressLine2": "Complément d'adresse",
+                "postalCode": "Code postal",
+                "city": "Ville",
+                "state": "État/Province",
+                "country": "Pays"
+            }
+        },
+        "delete": {
+            "title": "Supprimer le client",
+            "description": "Êtes-vous sûr de vouloir supprimer ce client ? Cette action ne peut pas être annulée.",
+            "actions": {
+                "cancel": "Annuler",
+                "delete": "Supprimer le client"
+            },
+            "messages": {
+                "error": "Échec de la suppression du client"
+            }
+        },
+        "header": {
+            "subtitle": "Gérez vos clients",
+            "count": "{{count}} clients {{found}}",
+            "found": "trouvés"
+        },
+        "noOptions": "Aucune option disponible. Créez un nouveau client."
+    },
+    "quotes": {
+        "search": {
+            "placeholder": "Rechercher des devis..."
+        },
+        "actions": {
+            "addNew": "Ajouter un nouveau devis"
+        },
+        "filters": {
+            "draft": "Brouillon",
+            "sent": "Envoyé",
+            "signed": "Signés",
+            "all": "Tous"
+        },
+        "emptyState": {
+            "noQuotes": "Aucun devis pour le moment",
+            "noResults": "Aucun devis trouvé",
+            "startAdding": "Commencez par créer votre premier devis.",
+            "tryDifferentSearch": "Essayez d'ajuster vos termes de recherche."
+        },
+        "list": {
+            "status": {
+                "draft": "Brouillon",
+                "sent": "Envoyé",
+                "expired": "Expiré",
+                "signed": "Signé"
+            },
+            "item": {
+                "title": "Devis {{number}} {{title}}",
+                "client": "Client",
+                "issued": "Émis le",
+                "validUntil": "Valide jusqu'au",
+                "totalHT": "Total HT",
+                "totalTTC": "Total TTC"
+            },
+            "tooltips": {
+                "downloadPdf": "Télécharger le PDF",
+                "edit": "Modifier le devis",
+                "sendSignature": "Envoyer pour signature",
+                "resendSignature": "Renvoyer pour signature",
+                "createInvoice": "Créer une facture à partir du devis",
+                "delete": "Supprimer le devis",
+                "view": "Voir les détails du devis"
+            },
+            "actions": {
+                "addNew": "Ajouter un nouveau devis"
+            },
+            "messages": {
+                "sendSignatureError": "Échec de l'envoi du devis pour signature",
+                "sendSignatureSuccess": "Devis envoyé pour signature avec succès",
+                "invoiceCreated": "Facture créée avec succès à partir du devis",
+                "invoiceCreateError": "Échec de la création de la facture à partir du devis"
+            },
+            "title": "Tous les devis",
+            "description": "Gérez et consultez tous vos devis en un seul endroit."
+        },
+        "progression": {
+            "title": "Progression",
+            "emptyState": "Aucun devis à afficher dans la progression.",
+            "noAction": "Aucune action",
+            "steps": {
+                "draft": "Brouillon",
+                "sent": "Envoyé",
+                "signed": "Signé"
+            },
+            "stepLabel": "Étape {{current}} / {{total}}",
+            "actions": {
+                "send": "Envoyer",
+                "resend": "Renvoyer",
+                "createInvoice": "Créer une facture"
+            },
+            "confirmations": {
+                "send": {
+                    "title": "Envoyer le devis",
+                    "description": "Êtes-vous sûr de vouloir envoyer le devis {{number}} à {{client}} ?"
+                },
+                "resend": {
+                    "title": "Renvoyer le devis",
+                    "description": "Êtes-vous sûr de vouloir renvoyer le devis {{number}} à {{client}} ?"
+                },
+                "cancel": "Annuler",
+                "confirm": "Confirmer"
+            }
+        },
+        "views": {
+            "list": "Liste",
+            "table": "Tableau"
+        },
+        "table": {
+            "columns": {
+                "number": "Numéro",
+                "client": "Client",
+                "status": "Statut",
+                "totalTTC": "Total (TTC)",
+                "createdAt": "Créé le",
+                "validUntil": "Valide jusqu'à"
+            },
+            "filters": {
+                "client": "Client",
+                "clientPlaceholder": "Tous les clients",
+                "clientNoResults": "Aucun client trouvé",
+                "year": "Année",
+                "month": "Mois",
+                "allYears": "Toutes les années",
+                "allMonths": "Tous les mois"
+            },
+            "actions": {
+                "export": "Exporter"
+            },
+            "emptyState": "Aucun devis ne correspond à ces filtres."
+        },
+        "createInvoiceDialog": {
+            "title": "Créer une facture à partir du devis",
+            "description": "Sélectionnez les articles à facturer depuis le devis {{number}}.",
+            "percentageLabel": "Pourcentage à facturer",
+            "amountLabel": "Montant à facturer",
+            "maxPercentageHint": "Il reste {{percent}} % du devis facturable.",
+            "alreadyInvoicedBadge": "Déjà facturé",
+            "remainingLabel": "Reste à facturer : {{remaining}}",
+            "remainingTotalLabel": "{{amount}} {{currency}} restants",
+            "totalSelectedLabel": "Total : {{amount}} {{currency}}",
+            "percentOfQuoteLabel": "{{percent}} % du devis",
+            "itemAmountLabel": "{{amount}} {{currency}}",
+            "actions": {
+                "confirm": "Créer la facture",
+                "cancel": "Annuler"
+            },
+            "errors": {
+                "quoteFullyInvoiced": "Ce devis a déjà été entièrement facturé.",
+                "quantityExceedsRemaining": "La quantité demandée dépasse la quantité restant à facturer."
+            },
+            "fields": {
+                "quantity": {
+                    "label": "Quantité"
+                }
+            }
+        },
+        "upsert": {
+            "title": {
+                "create": "Créer un nouveau devis",
+                "edit": "Modifier le devis"
+            },
+            "form": {
+                "title": {
+                    "label": "Titre",
+                    "placeholder": "Saisir le titre du devis"
+                },
+                "client": {
+                    "label": "Client",
+                    "placeholder": "Sélectionner un client",
+                    "errors": {
+                        "required": "Veuillez sélectionner un client"
+                    },
+                    "noOptions": "Il n'y a aucun client. Veuillez en créer un d'abord."
+                },
+                "currency": {
+                    "label": "Devise"
+                },
+                "discountRate": {
+                    "label": "Remise (%)",
+                    "placeholder": "Saisir le pourcentage de remise",
+                    "description": "Appliquée avant le calcul de la TVA.",
+                    "errors": {
+                        "required": "La remise est requise",
+                        "min": "La remise ne peut pas être négative",
+                        "max": "La remise ne peut pas dépasser 100 %"
+                    }
+                },
+                "validUntil": {
+                    "label": "Valide jusqu'au",
+                    "placeholder": "Sélectionner la date d'expiration"
+                },
+                "items": {
+                    "label": "Articles du devis",
+                    "addItem": "Ajouter un article",
+                    "name": {
+                        "placeholder": "Nom de l'article",
+                        "errors": {
+                            "required": "Le nom est requis"
+                        }
+                    },
+                    "description": {
+                        "placeholder": "Description de l'article",
+                        "hint": "Astuce : utilisez **gras** et *italique* pour mettre en valeur.",
+                        "errors": {
+                            "required": "La description est requise"
+                        }
+                    },
+                    "quantity": {
+                        "placeholder": "Qté",
+                        "unit": "pcs",
+                        "errors": {
+                            "required": "La quantité est requise",
+                            "min": "La quantité doit être d'au moins 1",
+                            "invalid": "Quantité invalide"
+                        }
+                    },
+                    "unitPrice": {
+                        "placeholder": "Prix unitaire",
+                        "errors": {
+                            "required": "Le prix unitaire est requis",
+                            "min": "Le prix unitaire doit être positif",
+                            "invalid": "Prix unitaire invalide"
+                        }
+                    },
+                    "vatRate": {
+                        "placeholder": "TVA %",
+                        "errors": {
+                            "required": "Le taux de TVA est requis",
+                            "min": "Le taux de TVA doit être positif"
+                        }
+                    }
+                },
+                "notes": {
+                    "label": "Notes",
+                    "placeholder": "Saisir des notes ou conditions supplémentaires"
+                },
+                "paymentMethod": {
+                    "label": "Méthode de paiement",
+                    "placeholder": "Sélectionner la méthode de paiement",
+                    "description": "La méthode de paiement préférée pour ce devis (Ex: Virement bancaire, Chèque, etc.)"
+                },
+                "paymentDetails": {
+                    "label": "Détails de paiement",
+                    "placeholder": "Saisir les détails de paiement",
+                    "description": "Informations supplémentaires pour le paiement (Ex: IBAN, instructions, etc.)"
+                }
+            },
+            "actions": {
+                "cancel": "Annuler",
+                "create": "Créer le devis",
+                "save": "Enregistrer les modifications"
+            },
+            "messages": {
+                "saveError": "Échec de l'enregistrement du devis",
+                "updateSuccess": "Devis mis à jour avec succès",
+                "updateError": "Erreur lors de la mise à jour du devis"
+            }
+        },
+        "view": {
+            "title": "Devis {{number}}",
+            "description": "Consultez tous les détails de ce devis.",
+            "status": {
+                "draft": "Brouillon",
+                "sent": "Envoyé",
+                "expired": "Expiré",
+                "signed": "Signé"
+            },
+            "fields": {
+                "title": "Titre",
+                "status": "Statut",
+                "createdAt": "Créé le",
+                "validUntil": "Valide jusqu'au",
+                "signedAt": "Signé le",
+                "client": "Client",
+                "signedBy": "Signé par",
+                "discountRate": "Taux de remise",
+                "discountAmount": "Montant de la remise",
+                "totalHT": "Total HT",
+                "totalVAT": "Montant TVA",
+                "totalTTC": "Total TTC",
+                "signature": "Signature"
+            }
+        },
+        "sendConfirmation": {
+            "title": "Envoyer le devis pour signature",
+            "description": "Ce devis sera envoyé pour signature à l'adresse email du client.",
+            "emailLabel": "Destinataire :",
+            "confirm": "Envoyer",
+            "cancel": "Annuler"
+        },
+        "delete": {
+            "title": "Supprimer le devis",
+            "description": "Êtes-vous sûr de vouloir supprimer ce devis ? Cette action ne peut pas être annulée.",
+            "actions": {
+                "cancel": "Annuler",
+                "delete": "Supprimer le devis"
+            },
+            "messages": {
+                "error": "Échec de la suppression du devis"
+            }
+        },
+        "pdf": {
+            "title": "Devis {{number}} - PDF",
+            "edit": {
+                "toggle": "Édition",
+                "saveQuote": "Sauvegarder le devis",
+                "saveSettings": "Sauvegarder les paramètres",
+                "fitToWidth": "Ajuster à la largeur"
+            }
+        },
+        "header": {
+            "subtitle": "Gérez vos devis",
+            "count": "{{count}} devis {{found}}",
+            "found": "trouvés"
+        },
+        "stats": {
+            "total": "Total des devis",
+            "draft": "Brouillon",
+            "signed": "Signés"
+        }
+    },
+    "invoices": {
+        "search": {
+            "placeholder": "Rechercher des factures..."
+        },
+        "actions": {
+            "addNew": "Ajouter une nouvelle facture"
+        },
+        "filters": {
+            "all": "Toutes",
+            "oneTime": "Ponctuelles",
+            "recurring": "Récurrentes"
+        },
+        "progression": {
+            "title": "Progression",
+            "emptyState": "Aucune facture à afficher dans la progression.",
+            "steps": {
+                "draft": "Brouillon",
+                "issued": "Émise",
+                "pendingClearance": "En attente de validation",
+                "cleared": "Validée",
+                "delivered": "Livrée",
+                "sent": "Envoyée",
+                "paid": "Payée",
+                "archived": "Archivée",
+                "partiallyPaid": "Payée partiellement",
+                "cancelled": "Annulée",
+                "corrected": "Corrigée"
+            },
+            "percentPaid": "{{percent}} % payé",
+            "stepLabel": "Étape {{current}} / {{total}}",
+            "actions": {
+                "send": "Envoyer",
+                "resend": "Renvoyer",
+                "paymentReceived": "Paiement reçu",
+                "archive": "Archiver",
+                "issue": "Émettre"
+            },
+            "confirmations": {
+                "send": {
+                    "title": "Envoyer la facture",
+                    "description": "Êtes-vous sûr de vouloir envoyer la facture {{number}} à {{client}} ?"
+                },
+                "resend": {
+                    "title": "Renvoyer la facture",
+                    "description": "Êtes-vous sûr de vouloir renvoyer la facture {{number}} à {{client}} ?"
+                },
+                "paymentReceived": {
+                    "title": "Paiement reçu",
+                    "description": "Confirmez-vous avoir reçu le paiement de la facture {{number}} ?"
+                },
+                "archive": {
+                    "title": "Archiver la facture",
+                    "description": "Êtes-vous sûr de vouloir archiver la facture {{number}} ? Cette action est irréversible, il ne sera plus possible de revenir en arrière."
+                },
+                "issue": {
+                    "title": "Émettre la facture",
+                    "description": "Êtes-vous sûr de vouloir émettre la facture {{number}} ? Le document sera verrouillé et se verra attribuer un numéro légal."
+                },
+                "confirm": "Confirmer",
+                "cancel": "Annuler"
+            },
+            "noAction": "Aucune action",
+            "noNumberYet": "Pas encore de numéro"
+        },
+        "views": {
+            "list": "Liste",
+            "table": "Tableau"
+        },
+        "table": {
+            "columns": {
+                "number": "Numéro",
+                "client": "Client",
+                "status": "Statut",
+                "totalTTC": "Total (TTC)",
+                "createdAt": "Créée le",
+                "dueDate": "Échéance"
+            },
+            "filters": {
+                "client": "Client",
+                "clientPlaceholder": "Tous les clients",
+                "clientNoResults": "Aucun client trouvé",
+                "year": "Année",
+                "month": "Mois",
+                "allYears": "Toutes les années",
+                "allMonths": "Tous les mois"
+            },
+            "actions": {
+                "export": "Exporter"
+            },
+            "emptyState": "Aucune facture ne correspond à ces filtres."
+        },
+        "statusFilters": {
+            "draft": "Brouillon",
+            "sent": "Envoyé",
+            "paid": "Payé",
+            "archived": "Archivé",
+            "issued": "Émise",
+            "cancelled": "Annulée",
+            "corrected": "Corrigée",
+            "all": "Toutes"
+        },
+        "emptyState": {
+            "noInvoices": "Aucune facture pour le moment",
+            "noResults": "Aucune facture trouvée",
+            "startAdding": "Commencez par créer votre première facture.",
+            "tryDifferentSearch": "Essayez d'ajuster vos termes de recherche."
+        },
+        "list": {
+            "status": {
+                "draft": "Brouillon",
+                "sent": "Envoyée",
+                "unpaid": "Impayée",
+                "overdue": "En retard",
+                "paid": "Payée",
+                "upcoming": "À venir",
+                "archived": "Archivée",
+                "issued": "Émise",
+                "cancelled": "Annulée",
+                "corrected": "Corrigée",
+                "pending_clearance": "En attente de dégrément",
+                "cleared": "Dégrée"
+            },
+            "item": {
+                "title": "Facture {{number}} {{title}}",
+                "upcomingTitle": "Prochaine facture - {{client}}",
+                "client": "Client",
+                "issued": "Émise le",
+                "due": "Échéance",
+                "nextInvoiceDate": "Prochaine facture le",
+                "payment": "Paiement",
+                "totalHT": "Total HT",
+                "totalTTC": "Total TTC"
+            },
+            "tooltips": {
+                "exportPdf": "Exporter le PDF",
+                "downloadPdf": "Télécharger le PDF",
+                "edit": "Modifier la facture",
+                "delete": "Supprimer la facture",
+                "issue": "Émettre la facture",
+                "creditNote": "Émettre un avoir",
+                "cancel": "Annuler la facture",
+                "sendByEmail": "Envoyer la facture par email"
+            },
+            "actions": {
+                "addNew": "Ajouter une nouvelle facture",
+                "downloadPdf": "Télécharger le PDF",
+                "downloadXml": "Télécharger le XML"
+            },
+            "messages": {
+                "markAsPaidSuccess": "Facture marquée comme payée avec succès",
+                "markAsPaidError": "Échec du marquage de la facture comme payée",
+                "sendByEmailSuccess": "La facture a été envoyée au client",
+                "archiveSuccess": "Facture archivée avec succès",
+                "archiveError": "Échec de l'archivage de la facture",
+                "issueSuccess": "Facture émise avec succès",
+                "issueError": "Échec de l'émission de la facture",
+                "correctSuccess": "Avoir émis",
+                "correctError": "Échec de l'émission de l'avoir",
+                "cancelSuccess": "Facture annulée",
+                "cancelError": "Échec de l'annulation de la facture",
+                "sendByEmailError": "Échec de l'envoi de la facture par e-mail"
+            },
+            "title": "Toutes les factures",
+            "description": "Gérez et consultez toutes vos factures en un seul endroit.",
+            "downloadFormats": {
+                "pdf": "PDF standard",
+                "facturx": "Factur-X",
+                "zugferd": "ZUGFeRD",
+                "xrechnung": "XRechnung",
+                "ubl": "UBL",
+                "cii": "CII"
+            }
+        },
+        "upsert": {
+            "title": {
+                "create": "Créer une nouvelle facture",
+                "edit": "Modifier la facture"
+            },
+            "tabs": {
+                "invoice": "Facture",
+                "recurring": "Facture récurrente",
+                "proforma": "Proforma",
+                "final": "Facture finale"
+            },
+            "form": {
+                "quote": {
+                    "label": "À partir d'un devis",
+                    "placeholder": "Sélectionner un devis",
+                    "errors": {
+                        "required": "Veuillez sélectionner un devis"
+                    }
+                },
+                "client": {
+                    "label": "Client",
+                    "placeholder": "Sélectionner un client",
+                    "errors": {
+                        "required": "Veuillez sélectionner un client"
+                    },
+                    "noOptions": "Il n'y a aucun client. Veuillez en créer un d'abord."
+                },
+                "dueDate": {
+                    "label": "Date d'échéance",
+                    "placeholder": "Sélectionner la date d'échéance"
+                },
+                "items": {
+                    "label": "Articles de la facture",
+                    "addItem": "Ajouter un article",
+                    "name": {
+                        "placeholder": "Nom de l'article",
+                        "errors": {
+                            "required": "Le nom est requis"
+                        }
+                    },
+                    "description": {
+                        "placeholder": "Description de l'article",
+                        "hint": "Astuce : utilisez **gras** et *italique* pour mettre en valeur.",
+                        "errors": {
+                            "required": "La description est requise"
+                        }
+                    },
+                    "quantity": {
+                        "placeholder": "Qté",
+                        "unit": "pcs",
+                        "errors": {
+                            "required": "La quantité est requise",
+                            "min": "La quantité doit être d'au moins 1",
+                            "invalid": "Quantité invalide"
+                        }
+                    },
+                    "unitPrice": {
+                        "placeholder": "Prix unitaire",
+                        "errors": {
+                            "required": "Le prix unitaire est requis",
+                            "min": "Le prix unitaire doit être positif",
+                            "invalid": "Prix unitaire invalide"
+                        }
+                    },
+                    "vatRate": {
+                        "placeholder": "TVA %",
+                        "errors": {
+                            "required": "Le taux de TVA est requis",
+                            "min": "Le taux de TVA doit être positif"
+                        }
+                    },
+                    "type": {
+                        "label": "Type",
+                        "hour": "Heure",
+                        "day": "Jour",
+                        "deposit": "Acompte / Arrhes",
+                        "service": "Service",
+                        "product": "Produit"
+                    }
+                },
+                "notes": {
+                    "label": "Notes",
+                    "placeholder": "Saisir des notes ou conditions supplémentaires"
+                },
+                "paymentMethod": {
+                    "label": "Méthode de paiement",
+                    "placeholder": "Sélectionner la méthode de paiement",
+                    "description": "La méthode de paiement préférée pour ce devis (Ex: Virement bancaire, Chèque, etc.)"
+                },
+                "currency": {
+                    "label": "Devise"
+                },
+                "discountRate": {
+                    "label": "Remise (%)",
+                    "placeholder": "Saisir le pourcentage de remise",
+                    "description": "Appliquée avant le calcul de la TVA.",
+                    "errors": {
+                        "required": "La remise est requise",
+                        "min": "La remise ne peut pas être négative",
+                        "max": "La remise ne peut pas dépasser 100 %"
+                    }
+                },
+                "deposits": {
+                    "label": "Acomptes liés",
+                    "description": "Sélectionner les factures d'acompte à déduire de cette facture finale.",
+                    "selected": "{{count}} acompte(s) sélectionné(s) — total : {{total}}",
+                    "none": "Aucune facture d'acompte non liée trouvée pour ce client."
+                },
+                "paymentDetails": {
+                    "label": "Détails de paiement",
+                    "placeholder": "Saisir les détails de paiement",
+                    "description": "Informations supplémentaires pour le paiement (Ex: IBAN, instructions, etc.)"
+                }
+            },
+            "actions": {
+                "cancel": "Annuler",
+                "create": "Créer la facture",
+                "save": "Enregistrer les modifications",
+                "createProforma": "Créer le proforma",
+                "createFinal": "Créer la facture finale"
+            },
+            "messages": {
+                "finalError": "Échec de la création de la facture définitive",
+                "proformaError": "Échec de la création de la facture proforma",
+                "saveError": "Échec de l'enregistrement de la facture"
+            }
+        },
+        "view": {
+            "title": "Facture {{number}}",
+            "description": "Consultez tous les détails de cette facture.",
+            "status": {
+                "draft": "Brouillon",
+                "sent": "Envoyée",
+                "unpaid": "Impayée",
+                "overdue": "En retard",
+                "paid": "Payée",
+                "archived": "Archivée",
+                "issued": "Émise",
+                "cancelled": "Annulée",
+                "corrected": "Corrigée",
+                "pending_clearance": "En attente de dégrément",
+                "cleared": "Dégrée"
+            },
+            "fields": {
+                "number": "Numéro de facture",
+                "title": "Titre",
+                "status": "Statut",
+                "createdAt": "Créée le",
+                "dueDate": "Date d'échéance",
+                "paidAt": "Payée le",
+                "updatedAt": "Mise à jour le",
+                "client": "Client",
+                "paymentMethod": "Mode de paiement",
+                "discountRate": "Taux de remise",
+                "discountAmount": "Montant de la remise",
+                "totalHT": "Total HT",
+                "totalVAT": "Montant TVA",
+                "totalTTC": "Total TTC",
+                "notes": "Notes",
+                "complianceStatus": "Statut de conformité",
+                "correctsInvoice": "Facture corrigée",
+                "corrections": "Corrections",
+                "linkedDeposits": "Factures d'acompte liées",
+                "totalDeposited": "Total des acomptes"
+            },
+            "messages": {
+                "cancellationNotAllowed": "Annulation non autorisée"
+            },
+            "actions": {
+                "edit": "Modifier le brouillon",
+                "creditNote": "Avoir",
+                "correctiveInvoice": "Facture rectificative",
+                "cancel": "Annuler",
+                "cancelAndReplace": "Annuler et remplacer",
+                "send": "Envoyer",
+                "convertToInvoice": "Convertir en facture",
+                "convertToInvoiceSuccess": "Proforma converti en facture",
+                "deposit": "Émettre une facture d'acompte",
+                "correctSuccess": "Correction émise",
+                "correctError": "Échec de l'émission de la correction",
+                "cancelSuccess": "Facture annulée",
+                "cancelError": "Échec de l'annulation de la facture",
+                "cancelAndReplaceSuccess": "Facture annulée et remplacée",
+                "cancelAndReplaceError": "Échec de l'annulation et du remplacement",
+                "sendSuccess": "Facture envoyée",
+                "sendError": "Échec de l'envoi de la facture",
+                "sendByEmail": "Envoyer par e-mail",
+                "submitClearance": "Soumettre pour validation",
+                "sendViaPeppol": "Envoyer via Peppol",
+                "sendToPortal": "Envoyer au portail",
+                "print": "Imprimer",
+                "awaitingClearance": "En attente de validation par l'administration",
+                "awaitingBuyerResponse": "En attente de réponse de l'acheteur",
+                "awaitingDelivery": "En attente de confirmation de livraison",
+                "refreshStatus": "Actualiser le statut",
+                "refreshStatusError": "Échec de l'actualisation du statut",
+                "refreshStatusSuccess": "Statut actualisé"
+            }
+        },
+        "sendConfirmation": {
+            "title": "Envoyer la facture par email",
+            "description": "Cette facture sera envoyée à l'adresse email du client.",
+            "emailLabel": "Destinataire :",
+            "confirm": "Envoyer",
+            "cancel": "Annuler"
+        },
+        "paymentReceived": {
+            "title": "Paiement reçu",
+            "description": "Saisissez le montant reçu pour cette facture.",
+            "percentLabel": "{{percent}} % de la facture seront payés",
+            "fields": {
+                "amount": {
+                    "label": "Montant reçu",
+                    "placeholder": "Saisissez le montant reçu",
+                    "errors": {
+                        "required": "Le montant doit être supérieur à 0",
+                        "tooHigh": "Le montant ne peut pas dépasser le solde restant"
+                    }
+                }
+            },
+            "actions": {
+                "confirm": "Confirmer",
+                "cancel": "Annuler"
+            }
+        },
+        "delete": {
+            "title": "Supprimer la facture",
+            "description": "Êtes-vous sûr de vouloir supprimer cette facture ? Cette action ne peut pas être annulée.",
+            "actions": {
+                "cancel": "Annuler",
+                "delete": "Supprimer la facture"
+            },
+            "messages": {
+                "error": "Échec de la suppression de la facture"
+            }
+        },
+        "pdf": {
+            "title": "Facture {{number}} - PDF"
+        },
+        "deposit": {
+            "title": "Émettre une facture d'acompte",
+            "description": "Créer une facture d'acompte standalone.",
+            "form": {
+                "amount": {
+                    "label": "Montant de l'acompte",
+                    "placeholder": "Saisir le montant de l'acompte",
+                    "errors": {
+                        "required": "Le montant est requis",
+                        "min": "Le montant doit être supérieur à 0"
+                    }
+                },
+                "notes": {
+                    "placeholder": "Notes optionnelles pour la facture d'acompte"
+                }
+            },
+            "actions": {
+                "create": "Créer la facture d'acompte"
+            },
+            "messages": {
+                "success": "Facture d'acompte créée",
+                "error": "Échec de la création de la facture d'acompte"
+            }
+        },
+        "header": {
+            "subtitle": "Gérez vos factures",
+            "count": "{{count}} factures {{found}}",
+            "found": "trouvées"
+        },
+        "stats": {
+            "total": "Total des factures",
+            "sent": "Envoyées",
+            "paid": "Payées"
+        }
+    },
+    "recurringInvoices": {
+        "frequency": {
+            "weekly": "Chaque semaine",
+            "biweekly": "Toutes les 2 semaines",
+            "monthly": "Chaque mois",
+            "bimonthly": "Tous les 2 mois",
+            "quarterly": "Tous les 3 mois",
+            "quadmonthly": "Tous les 4 mois",
+            "semiannually": "Tous les 6 mois",
+            "annually": "Chaque année"
+        },
+        "list": {
+            "actions": {
+                "addNew": "Ajouter une nouvelle facture récurrente",
+                "triggerManual": "Déclencher génération"
+            },
+            "item": {
+                "client": "Client",
+                "payment": "Paiement",
+                "frequency": "Fréquence",
+                "totalTTC": "Total TTC",
+                "nextRun": "Prochaine exécution",
+                "lastRun": "Dernière exécution",
+                "generatedCount": "Générées",
+                "paused": "En pause",
+                "autoIssue": "Émission auto",
+                "autoSend": "Envoi auto",
+                "skipNext": "Sauter le prochain",
+                "totalHT": "Total HT"
+            },
+            "tooltips": {
+                "view": "Voir les détails",
+                "edit": "Modifier",
+                "pause": "Mettre en pause",
+                "resume": "Reprendre",
+                "skipNext": "Sauter le prochain cycle",
+                "endNow": "Arrêter maintenant",
+                "delete": "Supprimer"
+            },
+            "messages": {
+                "pauseSuccess": "Facture récurrente mise en pause",
+                "resumeSuccess": "Facture récurrente reprise",
+                "skipNextSuccess": "Le prochain cycle sera ignoré",
+                "endNowSuccess": "Facture récurrente arrêtée",
+                "endNowError": "Échec de l'arrêt de la facture récurrente",
+                "pauseError": "Échec de la mise en pause de la facture récurrente",
+                "resumeError": "Échec de la reprise de la facture récurrente",
+                "skipNextError": "Échec du saut de la prochaine échéance",
+                "manual_process_success": "Processus de génération déclenché avec succès",
+                "manual_process_error": "Erreur lors du déclenchement du processus"
+            },
+            "title": "Factures récurrentes",
+            "description": "Gérez vos factures récurrentes pour automatiser la facturation"
+        },
+        "upsert": {
+            "title": {
+                "create": "Créer une facture récurrente",
+                "edit": "Modifier la facture récurrente"
+            },
+            "form": {
+                "quote": {
+                    "label": "À partir d'un devis",
+                    "placeholder": "Sélectionner un devis"
+                },
+                "client": {
+                    "label": "Client",
+                    "placeholder": "Sélectionner un client",
+                    "errors": {
+                        "required": "Veuillez sélectionner un client"
+                    },
+                    "noOptions": "Aucun client disponible. Veuillez d'abord créer un client."
+                },
+                "currency": {
+                    "label": "Devise"
+                },
+                "notes": {
+                    "label": "Notes",
+                    "placeholder": "Saisir des notes ou conditions supplémentaires"
+                },
+                "paymentMethod": {
+                    "label": "Méthode de paiement",
+                    "placeholder": "Sélectionner la méthode de paiement",
+                    "description": "La méthode de paiement préférée pour cette facture récurrente (Ex: Virement bancaire, Chèque, etc.)"
+                },
+                "frequency": {
+                    "label": "Fréquence",
+                    "placeholder": "Sélectionner la fréquence",
+                    "description": "Fréquence de génération des factures",
+                    "errors": {
+                        "required": "La fréquence est requise"
+                    }
+                },
+                "count": {
+                    "label": "Nombre d'occurrences",
+                    "placeholder": "Saisir le nombre d'occurrences",
+                    "description": "Nombre total de factures à générer (vide pour illimité)"
+                },
+                "until": {
+                    "label": "Jusqu'à",
+                    "placeholder": "Sélectionner la date de fin",
+                    "description": "Date jusqu'à laquelle les factures seront générées (vide pour illimité)"
+                },
+                "autoIssue": {
+                    "label": "Émission automatique",
+                    "description": "Attribuer automatiquement un numéro et émettre la facture lors de la génération (DRAFT → ÉMISE)"
+                },
+                "autoSend": {
+                    "label": "Envoi automatique",
+                    "description": "Envoyer automatiquement les factures par email aux clients après leur création"
+                },
+                "items": {
+                    "label": "Articles de la facture",
+                    "addItem": "Ajouter un article",
+                    "name": {
+                        "placeholder": "Nom de l'article",
+                        "errors": {
+                            "required": "Le nom est requis"
+                        }
+                    },
+                    "description": {
+                        "placeholder": "Description de l'article",
+                        "hint": "Astuce : utilisez **gras** et *italique* pour mettre en valeur.",
+                        "errors": {
+                            "required": "La description est requise"
+                        }
+                    },
+                    "quantity": {
+                        "placeholder": "Qté",
+                        "unit": "pcs",
+                        "errors": {
+                            "required": "La quantité est requise",
+                            "min": "La quantité doit être d'au moins 1",
+                            "invalid": "Quantité invalide"
+                        }
+                    },
+                    "unitPrice": {
+                        "placeholder": "Prix unitaire",
+                        "errors": {
+                            "required": "Le prix unitaire est requis",
+                            "min": "Le prix unitaire doit être positif",
+                            "invalid": "Prix unitaire invalide"
+                        }
+                    },
+                    "vatRate": {
+                        "placeholder": "TVA %",
+                        "errors": {
+                            "required": "Le taux de TVA est requis",
+                            "min": "Le taux de TVA doit être positif"
+                        }
+                    },
+                    "type": {
+                        "label": "Type",
+                        "hour": "Heure",
+                        "day": "Jour",
+                        "deposit": "Acompte / Arrhes",
+                        "service": "Service",
+                        "product": "Produit"
+                    }
+                },
+                "paymentDetails": {
+                    "label": "Détails de paiement",
+                    "placeholder": "Saisir les détails de paiement",
+                    "description": "Informations supplémentaires pour le paiement (Ex: IBAN, instructions, etc.)"
+                }
+            },
+            "actions": {
+                "cancel": "Annuler",
+                "create": "Créer la facture récurrente",
+                "save": "Enregistrer les modifications"
+            },
+            "messages": {
+                "saveError": "Échec de l'enregistrement de la facture récurrente"
+            }
+        },
+        "view": {
+            "title": "Détails de la facture récurrente",
+            "description": "Aperçu de ce modèle de facture récurrente",
+            "fields": {
+                "client": "Client",
+                "paymentMethod": "Méthode de paiement",
+                "frequency": "Fréquence",
+                "nextRun": "Prochaine exécution",
+                "lastRun": "Dernière exécution",
+                "generatedCount": "Factures générées",
+                "totalHT": "Total HT",
+                "totalVAT": "TVA",
+                "totalTTC": "Total TTC",
+                "notes": "Notes",
+                "generatedInvoices": "Factures générées"
+            }
+        },
+        "delete": {
+            "actions": {
+                "cancel": "Annuler",
+                "delete": "Supprimer la facture récurrente"
+            },
+            "description": "Êtes-vous sûr de vouloir supprimer cette facture récurrente ? Cette action est irréversible.",
+            "messages": {
+                "error": "Échec de la suppression de la facture récurrente"
+            },
+            "title": "Supprimer la facture récurrente"
+        },
+        "emptyState": {
+            "noInvoices": "Aucune facture récurrente pour le moment",
+            "noResults": "Aucune facture récurrente trouvée",
+            "startAdding": "Commencez par créer votre première facture récurrente."
+        },
+        "actions": {
+            "addNew": "Ajouter une nouvelle facture récurrente"
+        }
+    },
+    "dashboard": {
+        "title": "Tableau de bord",
+        "revenue": {
+            "title": "Aperçu du chiffre d'affaires",
+            "description": "Suivez vos performances financières dans le temps",
+            "thisMonth": "Ce mois-ci",
+            "thisYear": "Cette année",
+            "real": "Réel",
+            "forecast": "Prévision"
+        },
+        "quotes": {
+            "title": "Aperçu des devis",
+            "description": "Surveillez votre pipeline de devis et les taux de conversion",
+            "stats": {
+                "total": "Total des devis",
+                "draft": "Brouillons",
+                "sent": "Envoyés",
+                "signed": "Signés",
+                "expired": "Expirés"
+            },
+            "latestTitle": "Devis récents",
+            "noRecent": "Aucun devis récent"
+        },
+        "invoices": {
+            "title": "Aperçu des factures",
+            "description": "Suivez votre facturation et vos paiements",
+            "stats": {
+                "total": "Total des factures",
+                "unpaid": "Impayées",
+                "sent": "Envoyées",
+                "paid": "Payées",
+                "overdue": "En retard"
+            },
+            "latestTitle": "Factures récentes",
+            "noRecent": "Aucune facture récente"
+        }
+    },
+    "articles": {
+        "description": "Gérez un catalogue réutilisable de produits et services.",
+        "empty": "Aucun article pour le moment",
+        "actions": {
+            "cancel": "Annuler",
+            "add": "Ajouter",
+            "save": "Enregistrer",
+            "edit": "Modifier",
+            "delete": "Supprimer",
+            "deleting": "Suppression..."
+        },
+        "search": {
+            "placeholder": "Rechercher des articles..."
+        },
+        "list": {
+            "add": "Ajouter un article"
+        },
+        "picker": {
+            "placeholder": "Ajouter depuis le catalogue...",
+            "noResults": "Aucun article trouvé"
+        },
+        "fields": {
+            "name": {
+                "label": "Nom",
+                "placeholder": "ex. Heure de développement web"
+            },
+            "description": {
+                "label": "Description",
+                "placeholder": "Texte inséré dans la ligne"
+            },
+            "type": {
+                "label": "Type",
+                "hour": "Heure",
+                "day": "Jour",
+                "deposit": "Acompte",
+                "service": "Service",
+                "product": "Produit"
+            },
+            "unitPrice": {
+                "label": "Prix unitaire"
+            },
+            "vatRate": {
+                "label": "TVA (%)"
+            }
+        },
+        "upsert": {
+            "title": {
+                "create": "Ajouter un article",
+                "edit": "Modifier l'article"
+            },
+            "messages": {
+                "addSuccess": "Article ajouté",
+                "addError": "Échec de l'ajout de l'article",
+                "updateSuccess": "Article mis à jour",
+                "updateError": "Échec de la mise à jour de l'article",
+                "deleteSuccess": "Article supprimé",
+                "deleteError": "Échec de la suppression de l'article"
+            }
+        },
+        "delete": {
+            "description": "Êtes-vous sûr de vouloir supprimer \"{{name}}\" ? Cette action est irréversible."
+        },
+        "title": "Articles"
+    },
+    "paymentMethods": {
+        "title": "Méthodes de paiement",
+        "description": "Gérez des méthodes de paiement réutilisables (IBAN, PayPal, Espèces...)",
+        "actions": {
+            "cancel": "Annuler",
+            "add": "Ajouter",
+            "save": "Enregistrer",
+            "edit": "Modifier",
+            "delete": "Supprimer",
+            "deleting": "Suppression..."
+        },
+        "search": {
+            "placeholder": "Rechercher des méthodes de paiement..."
+        },
+        "list": {
+            "add": "Ajouter une méthode de paiement",
+            "empty": "Aucune méthode de paiement pour le moment"
+        },
+        "stats": {
+            "active": "Actives",
+            "inactive": "Inactives",
+            "total": "Total des méthodes de paiement"
+        },
+        "fields": {
+            "name": {
+                "label": "Nom",
+                "placeholder": "ex: Virement bancaire (pro)"
+            },
+            "details": {
+                "label": "Détails",
+                "placeholder": "IBAN, email PayPal, ..."
+            },
+            "type": {
+                "label": "Type",
+                "bank_transfer": "Virement bancaire",
+                "paypal": "PayPal",
+                "check": "Chèque",
+                "cash": "Espèces",
+                "other": "Autre"
+            },
+            "status": {
+                "label": "Statut"
+            }
+        },
+        "upsert": {
+            "title": {
+                "create": "Ajouter une méthode de paiement",
+                "edit": "Modifier la méthode de paiement"
+            },
+            "messages": {
+                "addSuccess": "Méthode de paiement ajoutée",
+                "addError": "Échec de l'ajout de la méthode de paiement",
+                "updateSuccess": "Méthode de paiement mise à jour",
+                "updateError": "Échec de la mise à jour de la méthode de paiement",
+                "deleteSuccess": "Méthode de paiement supprimée",
+                "deleteError": "Échec de la suppression de la méthode de paiement",
+                "nameRequired": "Le nom est requis"
+            },
+            "form": {
+                "name": {
+                    "label": "Nom",
+                    "placeholder": "ex: Virement bancaire (pro)"
+                },
+                "details": {
+                    "label": "Détails",
+                    "placeholder": "IBAN, email PayPal, ..."
+                },
+                "type": {
+                    "label": "Type",
+                    "options": {
+                        "bank_transfer": "Virement bancaire",
+                        "paypal": "PayPal",
+                        "check": "Chèque",
+                        "cash": "Espèces",
+                        "other": "Autre"
+                    },
+                    "bank_transfer": "Virement bancaire",
+                    "paypal": "PayPal",
+                    "check": "Chèque",
+                    "cash": "Espèces",
+                    "other": "Autre"
+                }
+            },
+            "actions": {
+                "cancel": "Annuler",
+                "add": "Ajouter",
+                "save": "Enregistrer",
+                "edit": "Modifier",
+                "delete": "Supprimer",
+                "deleting": "Suppression..."
+            }
+        },
+        "tooltips": {
+            "view": "Voir",
+            "edit": "Modifier",
+            "delete": "Supprimer"
+        },
+        "delete": {
+            "description": "Êtes-vous sûr de vouloir supprimer \"{{name}}\" ? Cette action ne peut pas être annulée."
+        },
+        "empty": "Aucun moyen de paiement disponible pour le moment.",
+        "add": {
+            "title": "Ajouter un moyen de paiement"
+        },
+        "messages": {
+            "nameRequired": "Le nom est requis",
+            "addSuccess": "Méthode de paiement ajoutée",
+            "addError": "Échec de l'ajout de la méthode de paiement",
+            "updateSuccess": "Méthode de paiement mise à jour",
+            "updateError": "Échec de la mise à jour de la méthode de paiement",
+            "deleteSuccess": "Méthode de paiement supprimée",
+            "deleteError": "Échec de la suppression de la méthode de paiement"
+        }
+    },
+    "settings": {
+        "title": "Paramètres",
+        "tabs": {
+            "company": "Entreprise",
+            "pdfTemplates": "Modèles PDF",
+            "emailTemplates": "Modèles d'email",
+            "account": "Compte",
+            "logs": "Journaux",
+            "invitations": "Invitations",
+            "dangerZone": "Zone de danger",
+            "plugins": "Plugins",
+            "webhooks": "Webhooks",
+            "apiKeys": "Clés API",
+            "channels": "Facturation électronique",
+            "signing": "Certificats de signature",
+            "members": "Membres",
+            "paymentTerms": "Conditions de paiement"
+        },
+        "paymentTerms": {
+            "title": "Conditions de paiement",
+            "description": "L'échéance proposée sur un nouveau devis ou une nouvelle facture, calculée depuis sa date d'émission. Vous pouvez toujours la modifier sur chaque document.",
+            "quote": {
+                "title": "Devis",
+                "description": "Date d'échéance proposée sur un nouveau devis."
+            },
+            "invoice": {
+                "title": "Factures",
+                "description": "Date d'échéance proposée sur une nouvelle facture."
+            },
+            "form": {
+                "days": "Nombre de jours",
+                "daysPlaceholder": "Aucune par défaut",
+                "daysHint": "Laissez vide pour que l'échéance reste vide.",
+                "daysInvalid": "Saisissez un nombre entier de jours entre 0 et 365.",
+                "mode": "Décompte",
+                "modes": {
+                    "net": "Net, depuis la date d'émission",
+                    "endOfMonth": "Fin de mois, depuis la date d'émission"
+                }
+            },
+            "capWarning": "Ce délai dépasse le maximum légal dans votre pays ({{maxNetDays}} jours nets, {{maxEndOfMonthDays}} jours fin de mois). Vous pouvez tout de même l'enregistrer.",
+            "save": "Enregistrer",
+            "messages": {
+                "saveSuccess": "Conditions de paiement enregistrées",
+                "saveError": "Échec de l'enregistrement des conditions de paiement"
+            }
+        },
+        "invitations": {
+            "create": {
+                "title": "Créer un code d'invitation",
+                "description": "Générez un nouveau code d'invitation pour inviter quelqu'un à créer un compte",
+                "expiresIn": "Expire dans (jours)",
+                "expiresPlaceholder": "Laisser vide pour pas d'expiration",
+                "button": "Générer le code",
+                "creating": "Génération...",
+                "role": "Rôle"
+            },
+            "list": {
+                "title": "Vos codes d'invitation",
+                "description": "Gérez les codes d'invitation que vous avez créés",
+                "code": "Code",
+                "status": "Statut",
+                "createdAt": "Créé le",
+                "expiresAt": "Expire le",
+                "usedBy": "Utilisé par",
+                "actions": "Actions",
+                "empty": "Vous n'avez pas encore créé de codes d'invitation",
+                "noExpiry": "Jamais",
+                "role": "Rôle"
+            },
+            "status": {
+                "active": "Actif",
+                "used": "Utilisé",
+                "expired": "Expiré"
+            },
+            "messages": {
+                "createSuccess": "Code d'invitation créé avec succès",
+                "createError": "Échec de la création du code d'invitation",
+                "deleteSuccess": "Code d'invitation supprimé",
+                "deleteError": "Échec de la suppression du code d'invitation",
+                "codeCopied": "Code copié dans le presse-papiers",
+                "fetchError": "Échec du chargement des codes d'invitation"
+            },
+            "roles": {
+                "owner": "Propriétaire",
+                "admin": "Administrateur",
+                "member": "Membre"
+            }
+        },
+        "company": {
+            "title": "Paramètres de l'entreprise",
+            "description": "Gérez les informations de votre entreprise et les détails commerciaux",
+            "basicInfo": "Informations de base",
+            "basicInfoDescription": "Détails essentiels sur votre entreprise",
+            "address": {
+                "title": "Informations d'adresse",
+                "description": "L'emplacement physique de votre entreprise"
+            },
+            "contact": {
+                "title": "Informations de contact",
+                "description": "Comment les clients peuvent contacter votre entreprise"
+            },
+            "numberFormats": {
+                "title": "Formats de numéros",
+                "description": "Personnalisez les formats de numéros pour les devis et factures"
+            },
+            "other": {
+                "title": "Autres paramètres",
+                "description": "Paramètres supplémentaires pour votre entreprise"
+            },
+            "form": {
+                "company": {
+                    "label": "Nom de l'entreprise",
+                    "placeholder": "Saisir le nom de votre entreprise",
+                    "description": "Le nom légal de votre entreprise",
+                    "errors": {
+                        "required": "Le nom de l'entreprise est requis",
+                        "empty": "Le nom de l'entreprise ne peut pas être vide",
+                        "maxLength": "Le nom de l'entreprise doit faire moins de 100 caractères"
+                    }
+                },
+                "description": {
+                    "label": "Description",
+                    "placeholder": "Brève description de votre entreprise",
+                    "description": "Une courte description de vos activités commerciales",
+                    "errors": {
+                        "maxLength": "La description doit faire moins de 500 caractères"
+                    }
+                },
+                "foundedAt": {
+                    "label": "Date de création",
+                    "placeholder": "Sélectionner la date de création",
+                    "description": "Quand votre entreprise a été créée",
+                    "errors": {
+                        "future": "La date de création ne peut pas être dans le futur"
+                    }
+                },
+                "currency": {
+                    "label": "Devise",
+                    "description": "Devise par défaut pour les factures et devis",
+                    "errors": {
+                        "required": "La devise est requise",
+                        "select": "Veuillez sélectionner une devise"
+                    }
+                },
+                "address": {
+                    "label": "Adresse",
+                    "placeholder": "Saisir l'adresse",
+                    "description": "L'adresse de votre entreprise",
+                    "errors": {
+                        "empty": "L'adresse est requise"
+                    }
+                },
+                "addressLine2": {
+                    "label": "Complément d'adresse (Optionnel)",
+                    "placeholder": "Appartement, étage, bâtiment, etc.",
+                    "description": "Informations d'adresse supplémentaires (optionnel)"
+                },
+                "postalCode": {
+                    "label": "Code postal",
+                    "placeholder": "Saisir le code postal",
+                    "errors": {
+                        "format": "Le format du code postal est invalide"
+                    }
+                },
+                "city": {
+                    "label": "Ville",
+                    "placeholder": "Saisir la ville",
+                    "errors": {
+                        "empty": "La ville est requise"
+                    }
+                },
+                "state": {
+                    "label": "État/Province (Optionnel)",
+                    "placeholder": "Saisir l'état ou la province",
+                    "description": "État ou province (par ex. CA, TX, Québec)"
+                },
+                "country": {
+                    "label": "Pays",
+                    "description": "Utilisé pour déterminer la recherche d'entreprise disponible (ex. SIRET pour la France)",
+                    "errors": {
+                        "empty": "Le pays est requis"
+                    },
+                    "placeholder": "Saisir le pays"
+                },
+                "phone": {
+                    "label": "Téléphone",
+                    "placeholder": "Saisir le numéro de téléphone",
+                    "description": "Le numéro de téléphone principal de votre entreprise",
+                    "errors": {
+                        "minLength": "Le numéro de téléphone doit faire au moins 8 caractères",
+                        "format": "Le format du numéro de téléphone est invalide"
+                    }
+                },
+                "email": {
+                    "label": "Email",
+                    "placeholder": "Saisir l'adresse email",
+                    "description": "L'adresse email principale de votre entreprise",
+                    "errors": {
+                        "required": "L'email est requis",
+                        "format": "Le format de l'email est invalide"
+                    }
+                },
+                "quoteStartingNumber": {
+                    "label": "Numéro de départ des devis",
+                    "placeholder": "Saisir le numéro de départ des devis",
+                    "description": "Le numéro à partir duquel les devis commenceront",
+                    "errors": {
+                        "min": "Le numéro de départ des devis doit être d'au moins 1"
+                    }
+                },
+                "quoteNumberFormat": {
+                    "label": "Format du numéro de devis",
+                    "placeholder": "Entrez le format du numéro de devis (ex: QUOTE-{year}-{number})",
+                    "description": "Format pour les numéros de devis",
+                    "errors": {
+                        "required": "Le format du numéro de devis est requis",
+                        "maxLength": "Le format du numéro de devis doit faire moins de 100 caractères",
+                        "format": "Format invalide. Utilisez {year}, {month}, {day}, {number} avec un padding optionnel (ex: {number:4})"
+                    }
+                },
+                "invoiceStartingNumber": {
+                    "label": "Numéro de départ des factures",
+                    "placeholder": "Saisir le numéro de départ des factures",
+                    "description": "Le numéro à partir duquel les factures commenceront",
+                    "errors": {
+                        "min": "Le numéro de départ des factures doit être d'au moins 1"
+                    }
+                },
+                "invoiceNumberFormat": {
+                    "label": "Format du numéro de facture",
+                    "placeholder": "Entrez le format du numéro de facture (ex: INVOICE-{year}-{number})",
+                    "description": "Format pour les numéros de facture",
+                    "errors": {
+                        "required": "Le format du numéro de facture est requis",
+                        "maxLength": "Le format du numéro de facture doit faire moins de 100 caractères",
+                        "format": "Format invalide. Utilisez {year}, {month}, {day}, {number} avec un padding optionnel (ex: {number:4})"
+                    }
+                },
+                "paymentStartingNumber": {
+                    "label": "Numéro de départ des paiements",
+                    "placeholder": "Saisir le numéro de départ des paiements",
+                    "description": "Le numéro à partir duquel les paiements commenceront",
+                    "errors": {
+                        "min": "Le numéro de départ doit être au moins 1."
+                    }
+                },
+                "paymentNumberFormat": {
+                    "label": "Format du numéro de paiement",
+                    "placeholder": "Entrez le format du numéro de paiement (ex: PAY-{year}-{number})",
+                    "description": "Format pour les numéros de paiement",
+                    "errors": {
+                        "required": "Le format du numéro de paiement est requis",
+                        "maxLength": "Le format du numéro de paiement doit faire moins de 100 caractères",
+                        "format": "Format invalide. Utilisez {year}, {month}, {day}, {number} avec un padding optionnel (ex: {number:4})"
+                    }
+                },
+                "invoicePDFFormat": {
+                    "label": "Format du PDF de la facture",
+                    "placeholder": "Sélectionner le format du PDF de la facture",
+                    "description": "Le format de fichier pour les factures PDF qui sera envoyé au client",
+                    "options": {
+                        "pdf": "PDF standard",
+                        "facturx": "Factur-X",
+                        "zugferd": "ZUGFeRD",
+                        "xrechnung": "XRechnung",
+                        "ubl": "UBL",
+                        "cii": "CII"
+                    },
+                    "errors": {
+                        "format": "Format de PDF de facture invalide",
+                        "required": "Le format du PDF de la facture est requis"
+                    }
+                },
+                "dateFormat": {
+                    "label": "Format de date",
+                    "placeholder": "Sélectionner le format de date",
+                    "description": "Le format de date utilisé dans les devis et factures",
+                    "errors": {
+                        "required": "Le format de date est requis",
+                        "format": "Format de date invalide",
+                        "maxLength": "Le format de date ne peut pas dépasser 50 caractères"
+                    }
+                },
+                "exemptVat": {
+                    "label": "TVA non applicable (art. 293 B du CGI)",
+                    "description": "Afficher la mention légale 'TVA non applicable, art. 293 B du CGI' sur les prochains documents lorsque activé et si le pays de l'entreprise est la France."
+                },
+                "identifiers": {
+                    "label": "Identifiants spécifiques au pays"
+                },
+                "saving": "Enregistrement...",
+                "saveSettings": "Enregistrer les paramètres",
+                "peppol": {
+                    "label": "Peppol / Routage électronique (optionnel)"
+                },
+                "peppolEndpointId": {
+                    "helpText": "Laissez vide si votre entreprise n'est pas enregistrée sur le réseau Peppol",
+                    "label": "Identifiant de point d'accès Peppol",
+                    "placeholder": "ex. 7300010000001"
+                },
+                "peppolSchemeId": {
+                    "label": "Schéma Peppol"
+                },
+                "legalId": {
+                    "label": "SIREN/SIRET",
+                    "placeholder": "Saisir le SIREN/SIRET de l'entreprise",
+                    "description": "Le numéro d'identification légal de votre entreprise",
+                    "errors": {
+                        "required": "L'identifiant légal est requis",
+                        "empty": "L'identifiant légal ne peut pas être vide",
+                        "maxLength": "L'identifiant légal doit faire moins de 50 caractères"
+                    }
+                },
+                "vat": {
+                    "label": "Numéro de TVA",
+                    "placeholder": "Saisir le numéro de TVA (ex: FR12345678901)",
+                    "description": "Le numéro d'identification TVA de votre entreprise",
+                    "errors": {
+                        "required": "Le numéro de TVA est requis",
+                        "empty": "Le numéro de TVA ne peut pas être vide",
+                        "maxLength": "Le numéro de TVA doit faire moins de 15 caractères",
+                        "format": "Le format du numéro de TVA est invalide (ex: FR12345678901)"
+                    }
+                },
+                "companyLaw": {
+                    "label": "Mentions de droit des sociétés",
+                    "description": "Ce que le droit des sociétés de votre pays exige sur vos documents : forme juridique, capital social, registre du commerce. Imprimé sous le nom de votre entreprise. Les champs dépendent de la forme juridique choisie.",
+                    "legalFormPlaceholder": "Choisissez votre forme juridique",
+                    "amountPlaceholder": "Montant"
+                }
+            },
+            "messages": {
+                "updateSuccess": "Paramètres de l'entreprise mis à jour avec succès",
+                "updateError": "Échec de la mise à jour des paramètres de l'entreprise"
+            }
+        },
+        "account": {
+            "title": "Paramètres du compte",
+            "description": "Gérez vos informations personnelles et la sécurité",
+            "profile": {
+                "title": "Informations du profil",
+                "description": "Mettez à jour vos détails personnels"
+            },
+            "password": {
+                "title": "Mot de passe et sécurité",
+                "description": "Changez votre mot de passe et les paramètres de sécurité",
+                "loading": "Chargement...",
+                "noPasswordSet": "Vous vous êtes connecté via un fournisseur externe (OIDC). Vous pouvez définir un mot de passe pour également vous connecter par email et mot de passe."
+            },
+            "form": {
+                "firstname": {
+                    "label": "Prénom",
+                    "placeholder": "Saisir votre prénom",
+                    "errors": {
+                        "required": "Le prénom est requis"
+                    }
+                },
+                "lastname": {
+                    "label": "Nom",
+                    "placeholder": "Saisir votre nom",
+                    "errors": {
+                        "required": "Le nom est requis"
+                    }
+                },
+                "email": {
+                    "label": "Email",
+                    "placeholder": "Saisir votre email",
+                    "errors": {
+                        "invalid": "Le format de l'email est invalide"
+                    }
+                },
+                "currentPassword": {
+                    "label": "Mot de passe actuel",
+                    "placeholder": "Saisir le mot de passe actuel",
+                    "errors": {
+                        "required": "Le mot de passe actuel est requis"
+                    }
+                },
+                "password": {
+                    "label": "Nouveau mot de passe",
+                    "labelNew": "Mot de passe",
+                    "placeholder": "Saisir le nouveau mot de passe",
+                    "errors": {
+                        "minLength": "Le mot de passe doit faire au moins 8 caractères",
+                        "letter": "Le mot de passe doit contenir au moins une lettre",
+                        "number": "Le mot de passe doit contenir au moins un chiffre",
+                        "special": "Le mot de passe doit contenir au moins un caractère spécial"
+                    }
+                },
+                "confirmPassword": {
+                    "label": "Confirmer le mot de passe",
+                    "placeholder": "Confirmer le nouveau mot de passe",
+                    "errors": {
+                        "match": "Les mots de passe ne correspondent pas"
+                    }
+                },
+                "errors": {
+                    "fieldsEmpty": "Tous les champs sont requis"
+                },
+                "updatingProfile": "Mise à jour...",
+                "updateProfile": "Mettre à jour le profil",
+                "updatingPassword": "Mise à jour...",
+                "updatePassword": "Mettre à jour le mot de passe",
+                "setPassword": "Définir le mot de passe"
+            },
+            "messages": {
+                "profileUpdateSuccess": "Profil mis à jour avec succès",
+                "profileUpdateError": "Échec de la mise à jour du profil",
+                "passwordUpdateSuccess": "Mot de passe mis à jour avec succès",
+                "passwordUpdateError": "Échec de la mise à jour du mot de passe"
+            },
+            "language": {
+                "title": "Langue",
+                "description": "Choisissez la langue de l'interface. Les langues marquées (beta) sont partiellement traduites ou traduites automatiquement."
+            }
+        },
+        "dangerZone": {
+            "title": "Zone de danger",
+            "description": "Actions irréversibles et destructrices",
+            "resetApp": {
+                "title": "Réinitialiser les données de l'application",
+                "description": "Supprimer tous les devis, factures et clients mais conserver votre compte",
+                "button": "Réinitialiser les données"
+            },
+            "resetDatabase": {
+                "title": "Tout réinitialiser",
+                "description": "Supprimer définitivement votre compte et toutes les données associées",
+                "button": "Réinitialiser la base de données"
+            },
+            "modal": {
+                "title": "Confirmer l'action dangereuse",
+                "description": "Veuillez saisir le code de vérification envoyé à votre email pour confirmer cette action.",
+                "otpLabel": "Code de vérification",
+                "otpPlaceholder": "0000-0000",
+                "warningApp": "Ceci réinitialisera toutes vos données d'application",
+                "warningAppDescription": "Tous les devis, factures et clients seront définitivement supprimés",
+                "warningDatabase": "Ceci supprimera entièrement votre compte",
+                "warningDatabaseDescription": "Votre compte et toutes les données seront définitivement supprimés",
+                "cancel": "Annuler",
+                "confirm": "Confirmer l'action"
+            },
+            "messages": {
+                "otpSentSuccess": "Code de vérification envoyé à votre email",
+                "otpSentError": "Échec de l'envoi du code de vérification",
+                "actionSuccess": "Action terminée avec succès",
+                "actionError": "Échec de l'action",
+                "actionFailed": "L'action a échoué",
+                "unexpectedError": "Une erreur inattendue s'est produite"
+            }
+        },
+        "plugins": {
+            "title": "Plugins ({{count}})",
+            "description": "Installez et gérez des plugins pour étendre les fonctionnalités de l'application",
+            "add": {
+                "title": "Ajouter un plugin",
+                "description": "Installez un plugin à partir d'un dépôt Git",
+                "gitUrl": {
+                    "label": "URL du dépôt Git",
+                    "placeholder": "https://github.com/username/repo"
+                }
+            },
+            "actions": {
+                "add": "Ajouter",
+                "addLoading": "Ajout en cours...",
+                "delete": "Supprimer",
+                "deleting": "Suppression en cours..."
+            },
+            "emptyState": {
+                "noPlugins": "Aucun plugin n'est installé. Ajoutez un plugin pour étendre les fonctionnalités."
+            },
+            "messages": {
+                "addSuccess": "Plugin ajouté avec succès",
+                "addError": "Erreur lors de l'ajout du plugin",
+                "deleteSuccess": "Plugin supprimé avec succès",
+                "deleteError": "Erreur lors de la suppression du plugin",
+                "toggleSuccess": "Plugin basculé avec succès",
+                "toggleError": "Erreur lors du basculement du plugin",
+                "configureSuccess": "Plugin configuré avec succès",
+                "configureError": "Erreur lors de la configuration du plugin"
+            },
+            "webhook": {
+                "secretPlaceholder": "Validez cette popup pour générer un secret sécurisé"
+            }
+        },
+        "pdfTemplates": {
+            "title": "Modèles PDF",
+            "description": "Personnalisez l'apparence de vos factures et devis",
+            "templateType": {
+                "title": "Type de modèle",
+                "description": "Choisissez quel modèle personnaliser",
+                "label": "Type de modèle",
+                "options": {
+                    "invoice": "Modèle de facture",
+                    "quote": "Modèle de devis",
+                    "payment": "Modèle de paiement"
+                }
+            },
+            "typography": {
+                "title": "Typographie",
+                "description": "Options de police et de style de texte",
+                "fontFamily": "Famille de police"
+            },
+            "logo": {
+                "title": "Logo et couleur",
+                "description": "Paramètres du logo de l'entreprise",
+                "color": "Couleur",
+                "includeLogo": "Inclure le logo",
+                "logoPreview": "Aperçu du logo",
+                "uploadText": "Cliquer pour télécharger le logo"
+            },
+            "spacing": {
+                "title": "Espacement et mise en page",
+                "description": "Contrôler l'espacement et les marges",
+                "padding": "Espacement"
+            },
+            "labels": {
+                "invoice": "Facture",
+                "quote": "Devis",
+                "payment": "Paiement",
+                "billTo": "Facturer à",
+                "quoteFor": "Devis pour",
+                "validUntil": "Valide jusqu'au",
+                "dueDate": "Date d'échéance",
+                "paymentDate": "Date de paiement",
+                "date": "Date",
+                "description": "Description",
+                "receivedFrom": "Reçu de",
+                "invoiceRefer": "Référence de la facture",
+                "quantity": "Quantité",
+                "unitPrice": "Prix unitaire",
+                "total": "Total",
+                "subtotal": "Sous-total",
+                "discount": "Remise",
+                "vat": "TVA",
+                "grandTotal": "Total général",
+                "vatRate": "Taux de TVA",
+                "paymentMethod": "Méthode de paiement",
+                "paymentDetails": "Détails de paiement",
+                "paymentMethodVariants": "Noms affichés des méthodes de paiement",
+                "paymentMethodBankTransfer": "Virement bancaire",
+                "paymentMethodPayPal": "PayPal",
+                "paymentMethodCash": "Espèces",
+                "paymentMethodCheck": "Chèque",
+                "paymentMethodOther": "Autre",
+                "notes": "Notes",
+                "totalReceived": "Total reçu",
+                "hour": "Heure",
+                "day": "Jour",
+                "deposit": "Acompte / Arrhes",
+                "service": "Service",
+                "product": "Produit",
+                "type": "Type",
+                "legalId": "SIRET/SIREN",
+                "vatId": "Numéro de TVA",
+                "title": "Libellés et texte"
+            },
+            "defaultLabels": {
+                "invoice": "Facture",
+                "quote": "Devis",
+                "payment": "Paiement",
+                "billTo": "Facturer à",
+                "quoteFor": "Devis pour",
+                "validUntil": "Valide jusqu'au",
+                "dueDate": "Date d'échéance",
+                "paymentDate": "Date de paiement",
+                "date": "Date",
+                "description": "Description",
+                "receivedFrom": "Reçu de",
+                "invoiceRefer": "Référence de la facture",
+                "quantity": "Quantité",
+                "unitPrice": "Prix unitaire",
+                "paymentMethodBankTransfer": "Virement bancaire",
+                "paymentMethodPayPal": "PayPal",
+                "paymentMethodCash": "Espèces",
+                "paymentMethodCheck": "Chèque",
+                "paymentMethodOther": "Autre",
+                "total": "Total",
+                "subtotal": "Sous-total",
+                "discount": "Remise",
+                "vat": "TVA",
+                "grandTotal": "Total général",
+                "vatRate": "Taux de TVA",
+                "paymentMethod": "Méthode de paiement",
+                "paymentDetails": "Détails de paiement",
+                "notes": "Notes",
+                "totalReceived": "Total reçu",
+                "hour": "Heure",
+                "day": "Jour",
+                "deposit": "Acompte / Arrhes",
+                "service": "Service",
+                "product": "Produit",
+                "type": "Type",
+                "legalId": "SIRET/SIREN",
+                "VATId": "N° de TVA",
+                "vatId": "Numéro de TVA"
+            },
+            "preview": {
+                "title": "Aperçu",
+                "description": "Aperçu en direct de votre modèle de {{templateType}}",
+                "iframeTitle": "Aperçu du modèle"
+            },
+            "saveButton": "Enregistrer les paramètres du modèle",
+            "messages": {
+                "updateSuccess": "Paramètres du modèle mis à jour avec succès",
+                "updateError": "Échec de la mise à jour des paramètres du modèle"
+            }
+        },
+        "emailTemplates": {
+            "title": "Modèles d'email",
+            "description": "Personnalisez les modèles d'email pour les factures et devis",
+            "editor": {
+                "subject": "Objet",
+                "subjectPlaceholder": "Saisir l'objet de l'email",
+                "body": "Corps de l'email",
+                "htmlPlaceholder": "Saisir le contenu HTML...",
+                "htmlTip": "Vous pouvez utiliser des balises HTML pour le formatage",
+                "availableVariables": "Variables disponibles",
+                "variablesTip": "Utilisez ces variables dans votre modèle en les entourant d'accolades doubles"
+            },
+            "preview": {
+                "from": "De",
+                "to": "À",
+                "subject": "Objet",
+                "reply": "Répondre",
+                "forward": "Transférer",
+                "archive": "Archiver"
+            },
+            "saveButton": "Enregistrer le modèle",
+            "messages": {
+                "saveSuccess": "Modèle {{name}} enregistré avec succès",
+                "saveError": "Échec de l'enregistrement du modèle"
+            }
+        },
+        "webhooks": {
+            "title": "Paramètres Webhooks",
+            "description": "Gérez les webhooks sortants pour les événements de l'application",
+            "create": {
+                "title": "Créer un webhook",
+                "description": "Créez un nouveau webhook pour recevoir des événements",
+                "url": "URL du webhook",
+                "type": "Type",
+                "events": "Événements",
+                "button": "Créer le webhook"
+            },
+            "card": {
+                "events": "Écoute les événements :",
+                "edit": "Modifier",
+                "delete": "Supprimer",
+                "editPrompt": "Saisissez la nouvelle URL du webhook"
+            },
+            "createdSecretNotice": "Ce secret ne sera affiché qu'une seule fois. Conservez-le en lieu sûr.",
+            "createdSecretTitle": "Secret du webhook",
+            "messages": {
+                "createError": "Échec de la création du webhook",
+                "deleteError": "Échec de la suppression du webhook",
+                "updateError": "Échec de la mise à jour du webhook"
+            }
+        },
+        "apiKeys": {
+            "title": "Clés API",
+            "description": "Gérez les clés API pour authentifier la CLI ou des clients tiers auprès de l'API",
+            "swaggerLink": "Documentation de l'API",
+            "createdKeyTitle": "Clé API créée",
+            "createdKeyNotice": "Cette clé ne sera affichée qu'une seule fois. Conservez-la en lieu sûr.",
+            "create": {
+                "title": "Créer une clé API",
+                "description": "Générer une nouvelle clé API",
+                "name": "Nom",
+                "namePlaceholder": "ex. CLI sur mon ordinateur portable",
+                "button": "Créer une clé API",
+                "scopes": "Scopes"
+            },
+            "card": {
+                "lastUsed": "Dernière utilisation : {{date}}",
+                "neverUsed": "Jamais utilisée",
+                "revoke": "Révoquer",
+                "noScopes": "Aucun scope accordé"
+            }
+        },
+        "audit": {
+            "export": "Exporter l'audit",
+            "exportError": "Échec de l'export de la piste d'audit"
+        },
+        "channels": {
+            "actions": {
+                "connect": "Connecter",
+                "documentation": "Documentation",
+                "edit": "Modifier"
+            },
+            "availableFrom": "Disponible à partir du {{date}}",
+            "configure": "Configurer",
+            "configureDesc": "Définir les identifiants pour",
+            "description": "Connectez les canaux de transmission requis par le pays de votre entreprise. Les secrets sont chiffrés au repos.",
+            "emptyState": "Aucun canal de transmission requis pour votre pays",
+            "messages": {
+                "deleteError": "Échec de la déconnexion",
+                "deleteSuccess": "Canal déconnecté",
+                "saveError": "Échec de l'enregistrement de la configuration",
+                "saveSuccess": "Canal configuré"
+            },
+            "status": {
+                "connected": "Connecté",
+                "notConfigured": "Non configuré"
+            },
+            "title": "Canaux de facturation électronique"
+        },
+        "signing": {
+            "deleteError": "Échec de la suppression du certificat",
+            "deleteSuccess": "Certificat supprimé",
+            "description": "Téléversez les certificats de signature PKCS#12 de votre entreprise pour les signatures électroniques XAdES, CAdES et PAdES. Les fichiers et mots de passe sont chiffrés au repos et ne sont jamais renvoyés.",
+            "emptyState": "Aucun certificat de signature configuré. Les factures seront transmises non signées.",
+            "expires": "Expire le",
+            "serial": "N° de série",
+            "status": {
+                "expired": "Expiré",
+                "inactive": "Inactif"
+            },
+            "title": "Certificats de signature",
+            "upload": {
+                "applicability": "S'applique à",
+                "applicabilityAll": "Tous les formats (*)",
+                "description": "Téléversez un certificat PKCS#12 (.pfx / .p12). Le fichier et le mot de passe sont chiffrés au repos et ne sont jamais renvoyés.",
+                "environment": "Environnement",
+                "error": "Échec du téléversement",
+                "file": "Fichier PFX / P12",
+                "label": "Libellé",
+                "labelPlaceholder": "ex. Certificat de production FR 2025",
+                "noPfx": "Veuillez sélectionner un fichier .pfx / .p12",
+                "password": "Mot de passe du PFX",
+                "passwordPlaceholder": "Mot de passe du certificat",
+                "submit": "Téléverser",
+                "success": "Certificat téléversé",
+                "title": "Téléverser un certificat de signature"
+            },
+            "uploadButton": "Téléverser un certificat"
+        },
+        "members": {
+            "title": "Membres de l'entreprise",
+            "description": "Gérez qui a accès à cette entreprise et son rôle",
+            "empty": "Aucun membre pour le moment",
+            "list": {
+                "name": "Nom",
+                "email": "E-mail",
+                "role": "Rôle",
+                "actions": "Actions"
+            },
+            "messages": {
+                "roleUpdateSuccess": "Rôle du membre mis à jour",
+                "roleUpdateError": "Échec de la mise à jour du rôle du membre",
+                "removeSuccess": "Membre retiré",
+                "removeError": "Échec du retrait du membre"
+            }
+        }
+    },
+    "sidebar": {
+        "navigation": {
+            "dashboard": "Tableau de bord",
+            "quotes": "Devis",
+            "invoices": "Factures",
+            "payments": "Paiements",
+            "clients": "Clients",
+            "articles": "Articles",
+            "paymentMethods": "Méthodes de paiement",
+            "stats": "Statistiques",
+            "settings": "Paramètres",
+            "receivedInvoices": "Factures reçues",
+            "compliance": "Conformité",
+            "expenses": "Dépenses"
+        },
+        "company": {
+            "plan": "Entreprise",
+            "switcherLabel": "Vos entreprises",
+            "createNew": "Créer une nouvelle entreprise",
+            "manage": "Gérer l'entreprise"
+        },
+        "menu": "Menu",
+        "theme": {
+            "toggleTheme": "Basculer le thème",
+            "light": "Clair",
+            "dark": "Sombre",
+            "system": "Système"
+        },
+        "userMenu": {
+            "account": "Compte",
+            "logout": "Se déconnecter"
+        },
+        "companyDialog": {
+            "title": "Terminer la configuration de l'entreprise",
+            "description": "Veuillez compléter les informations de votre entreprise pour continuer à utiliser l'application.",
+            "goButton": "Aller aux paramètres de l'entreprise"
+        }
+    },
+    "auth": {
+        "serverUnavailable": {
+            "title": "Service temporairement indisponible",
+            "description": "Impossible de joindre le serveur. Vérifiez les logs."
+        },
+        "login": {
+            "title": "Se connecter",
+            "description": "Saisissez vos identifiants pour accéder à votre compte",
+            "form": {
+                "email": {
+                    "label": "Email"
+                },
+                "password": {
+                    "label": "Mot de passe"
+                },
+                "loggingIn": "Connexion...",
+                "loginButton": "Se connecter"
+            },
+            "noAccount": "Vous n'avez pas de compte ?",
+            "signUpLink": "S'inscrire",
+            "messages": {
+                "loginSuccess": "Connexion réussie",
+                "loginError": "Identifiants invalides"
+            },
+            "oidc": "Se connecter avec OIDC.",
+            "oidcLink": "Connexion OIDC",
+            "errors": {
+                "invalidEmail": "Veuillez saisir une adresse email valide",
+                "passwordRequired": "Le mot de passe est requis"
+            }
+        },
+        "signup": {
+            "title": "Créer un compte",
+            "description": "Créez un nouveau compte pour commencer",
+            "form": {
+                "firstname": {
+                    "label": "Prénom",
+                    "placeholder": "Saisir votre prénom"
+                },
+                "lastname": {
+                    "label": "Nom",
+                    "placeholder": "Saisir votre nom"
+                },
+                "email": {
+                    "label": "Email",
+                    "placeholder": "Saisir votre email"
+                },
+                "password": {
+                    "label": "Mot de passe",
+                    "placeholder": "Créer un mot de passe",
+                    "requirements": "Exigences du mot de passe :"
+                },
+                "invitationCode": {
+                    "label": "Code d'invitation",
+                    "placeholder": "Entrez votre code d'invitation",
+                    "hint": "Vous avez besoin d'un code d'invitation d'un utilisateur existant pour vous inscrire"
+                },
+                "creatingAccount": "Création du compte...",
+                "createButton": "Créer le compte"
+            },
+            "hasAccount": "Vous avez déjà un compte ?",
+            "signInLink": "Se connecter",
+            "errors": {
+                "invitationCodeRequired": "Un code d'invitation est requis pour s'inscrire",
+                "invalidInvitationCode": "Code d'invitation invalide ou expiré",
+                "genericError": "Une erreur s'est produite lors de la création de votre compte",
+                "firstnameMinLength": "Le prénom doit faire au moins 2 caractères",
+                "lastnameMinLength": "Le nom doit faire au moins 2 caractères",
+                "invalidEmail": "Veuillez saisir une adresse email valide",
+                "passwordMinLength": "Le mot de passe doit faire au moins 8 caractères",
+                "passwordLetter": "Le mot de passe doit contenir au moins une lettre",
+                "passwordNumber": "Le mot de passe doit contenir au moins un chiffre",
+                "passwordSpecial": "Le mot de passe doit contenir au moins un caractère spécial"
+            },
+            "messages": {
+                "accountCreated": "Compte créé avec succès"
+            },
+            "oidc": "Créer un compte avec OIDC.",
+            "oidcLink": "Inscription OIDC"
+        }
+    },
+    "unavailable": {
+        "title": "Indisponible sur Mobile/Tablet",
+        "description": "Cette fonctionnalité n'est disponible que sur les appareils de bureau pour une expérience optimale."
+    },
+    "component": {
+        "currency-select": {
+            "placeholder": "Sélectionner une devise",
+            "searchPlaceholder": "Rechercher des devises...",
+            "noResults": "Aucune devise trouvée"
+        },
+        "country-select": {
+            "placeholder": "Sélectionner un pays",
+            "searchPlaceholder": "Rechercher un pays...",
+            "noResults": "Aucun pays trouvé"
+        }
+    },
+    "common": {
+        "loading": "Chargement...",
+        "finish": "Terminer",
+        "valueWithCurrency": "{{amount}} {{currency}}",
+        "cancel": "Annuler",
+        "previous": "Précédent",
+        "next": "Suivant",
+        "units": {
+            "day": "Jour",
+            "week": "Semaine",
+            "month": "Mois",
+            "year": "Année"
+        }
+    },
+    "payments": {
+        "breakdown": {
+            "label": "Répartition par article"
+        },
+        "search": {
+            "placeholder": "Rechercher des paiements..."
+        },
+        "actions": {
+            "addNew": "Ajouter un nouveau paiement"
+        },
+        "emptyState": {
+            "noPayments": "Aucun paiement pour le moment",
+            "noResults": "Aucun paiement trouvé",
+            "startAdding": "Commencez par créer votre premier paiement.",
+            "tryDifferentSearch": "Essayez d'ajuster vos termes de recherche."
+        },
+        "list": {
+            "item": {
+                "title": "Paiement {{number}}",
+                "invoice": "Facture",
+                "totalItemCount": "Nombre total d'articles",
+                "totalPaid": "Total payé",
+                "noInvoice": "Aucune facture",
+                "client": "Client",
+                "issued": "Émis",
+                "validUntil": "Valide jusqu'à",
+                "totalHT": "Total (HT)",
+                "totalTTC": "Total (TTC)"
+            },
+            "tooltips": {
+                "downloadPdf": "Télécharger le PDF",
+                "edit": "Modifier le paiement",
+                "sendToClient": "Envoyer au client",
+                "delete": "Supprimer le paiement",
+                "view": "Voir le paiement"
+            },
+            "messages": {
+                "emailSent": "Paiement envoyé au client avec succès.",
+                "emailError": "Échec de l'envoi du paiement au client."
+            },
+            "actions": {
+                "addNew": "Ajouter un nouveau paiement"
+            },
+            "title": "Tous les paiements",
+            "description": "Gérez et consultez tous vos paiements en un seul endroit.",
+            "status": {
+                "draft": "Brouillon",
+                "sent": "Envoyé",
+                "signed": "Signé"
+            }
+        },
+        "upsert": {
+            "title": {
+                "edit": "Modifier le paiement",
+                "create": "Créer un paiement"
+            },
+            "form": {
+                "client": {
+                    "label": "Client",
+                    "errors": {
+                        "required": "Le client est requis."
+                    }
+                },
+                "amount": {
+                    "label": "Montant total",
+                    "placeholder": "Saisissez le montant du paiement"
+                },
+                "items": {
+                    "label": "Articles",
+                    "quantity": {
+                        "errors": {
+                            "required": "La quantité est requise.",
+                            "min": "La quantité doit être d'au moins 1.",
+                            "invalid": "Quantité invalide."
+                        }
+                    },
+                    "unitPrice": {
+                        "errors": {
+                            "required": "Le prix unitaire est requis.",
+                            "min": "Le prix unitaire doit être d'au moins 0.",
+                            "invalid": "Prix unitaire invalide."
+                        }
+                    },
+                    "vatRate": {
+                        "errors": {
+                            "required": "Le taux de TVA est requis.",
+                            "min": "Le taux de TVA doit être d'au moins 0."
+                        }
+                    },
+                    "errors": {
+                        "negativeTotal": "Le total des paiements de cette facture ne peut pas être négatif"
+                    },
+                    "placeholder": "Ajoutez un article",
+                    "noResults": "Aucun article ajouté",
+                    "addButton": "Ajouter un article",
+                    "description": {
+                        "errors": {
+                            "required": "La description est requise."
+                        }
+                    }
+                },
+                "invoice": {
+                    "label": "Facture",
+                    "placeholder": "Sélectionnez une facture",
+                    "noResults": "Aucune facture associée"
+                },
+                "paymentMethod": {
+                    "label": "Méthode de paiement",
+                    "placeholder": "Entrez la méthode de paiement",
+                    "description": "La méthode utilisée pour effectuer le paiement"
+                },
+                "paidAt": {
+                    "label": "Date du paiement",
+                    "placeholder": "Choisissez la date du paiement"
+                },
+                "paymentDetails": {
+                    "label": "Détails du paiement",
+                    "placeholder": "Entrez les détails du paiement",
+                    "description": "Informations supplémentaires sur le paiement"
+                }
+            },
+            "actions": {
+                "cancel": "Annuler",
+                "save": "Enregistrer les modifications",
+                "create": "Créer un paiement",
+                "edit": "Modifier le paiement"
+            },
+            "messages": {
+                "saveError": "Échec de l'enregistrement du paiement"
+            }
+        },
+        "sendConfirmation": {
+            "title": "Envoyer le paiement au client",
+            "description": "Ce paiement sera envoyé à l'adresse email du client.",
+            "emailLabel": "Destinataire :",
+            "confirm": "Envoyer",
+            "cancel": "Annuler"
+        },
+        "delete": {
+            "title": "Supprimer le paiement",
+            "description": "Êtes-vous sûr de vouloir supprimer ce paiement ? Cette action ne peut pas être annulée.",
+            "actions": {
+                "cancel": "Annuler",
+                "delete": "Supprimer"
+            },
+            "messages": {
+                "error": "Échec de la suppression du paiement"
+            }
+        },
+        "pdf": {
+            "title": "Paiement {{number}} - PDF"
+        },
+        "tabs": {
+            "list": "Liste",
+            "table": "Tableau"
+        },
+        "table": {
+            "columns": {
+                "number": "Numéro",
+                "invoice": "Facture",
+                "client": "Client",
+                "totalPaid": "Montant payé",
+                "paidAt": "Date de paiement",
+                "paymentMethod": "Moyen de paiement"
+            },
+            "filters": {
+                "invoice": "Facture",
+                "invoicePlaceholder": "Toutes les factures",
+                "invoiceNoResults": "Aucune facture trouvée",
+                "client": "Client",
+                "clientPlaceholder": "Tous les clients",
+                "clientNoResults": "Aucun client trouvé",
+                "year": "Année",
+                "month": "Mois",
+                "allYears": "Toutes les années",
+                "allMonths": "Tous les mois"
+            },
+            "actions": {
+                "export": "Exporter"
+            },
+            "emptyState": "Aucun paiement ne correspond à ces filtres."
+        },
+        "header": {
+            "subtitle": "Gérez vos paiements",
+            "count": "{{count}} paiements {{found}}",
+            "found": "trouvés"
+        },
+        "stats": {
+            "total": "Total des paiements",
+            "draft": "Brouillon",
+            "sent": "Envoyé",
+            "signed": "Signé"
+        }
+    },
+    "stats": {
+        "title": "Statistiques",
+        "description": "Afficher les montants facturés, les revenus et les acomptes par mois et par année.",
+        "noData": "Aucune donnée disponible pour la période sélectionnée.",
+        "controls": {
+            "year": "Année",
+            "range": "Plage d'années",
+            "tabs": {
+                "monthly": "Par mois",
+                "yearly": "Par années"
+            }
+        },
+        "monthly": {
+            "title": "Statistiques mensuelles"
+        },
+        "yearly": {
+            "title": "Statistiques annuelles"
+        },
+        "month": "Mois",
+        "year": "Année",
+        "invoiced": "Facturé (TTC)",
+        "revenue": "Chiffre d'affaire (HT)",
+        "deposits": "Encaissements (facture payée)"
+    },
+    "webhook": {
+        "instructions": {
+            "documenso": {
+                "title": "Instructions pour la configuration du webhook Documenso :",
+                "step1": "1. Accédez à votre panneau d'administration Documenso",
+                "step2": "2. Configurez l'URL du webhook",
+                "step3": "3. Configurez le secret du webhook",
+                "step4": "4. Activez les événements suivants : document.signed, document.completed (minimum requis)",
+                "step5": "5. Événements supplémentaires que vous pouvez activer : document.pending, document.completed, document.rejected"
+            }
+        },
+        "modal": {
+            "title": "Configuration du webhook pour {{pluginName}}",
+            "url": "URL du webhook",
+            "secret": "Secret du webhook",
+            "secretDescription": "Gardez ce secret sécurisé. Il sera utilisé pour vérifier l'authenticité du webhook.",
+            "instructions": "Instructions de configuration",
+            "warning": "Configurez à la fois l'URL et le secret du webhook dans les paramètres de {{pluginName}} pour recevoir des mises à jour authentifiées en temps réel. Stockez le secret en sécurité - il ne sera plus affiché.",
+            "gotIt": "Compris !"
+        }
+    },
+    "folderSelect": {
+        "placeholder": "Sélectionnez un dossier...",
+        "title": "Sélectionner un dossier",
+        "newFolder": "Nouveau dossier",
+        "folderName": "Nom du dossier...",
+        "create": "Créer",
+        "cancel": "Annuler",
+        "selectThisFolder": "Sélectionner ce dossier",
+        "noSubdirectories": "Aucun sous-dossier trouvé",
+        "loading": "Chargement des répertoires...",
+        "browse": "Parcourir"
+    },
+    "receivedInvoices": {
+        "title": "Factures reçues",
+        "description": "Factures fournisseurs reçues via les canaux de facturation électronique.",
+        "emptyState": {
+            "title": "Aucune facture reçue",
+            "description": "Les factures fournisseurs reçues via PDP, SdI, Peppol ou KSeF apparaîtront ici."
+        },
+        "columns": {
+            "date": "Date",
+            "sender": "Expéditeur",
+            "number": "N° de facture",
+            "amount": "Montant",
+            "status": "Statut",
+            "channel": "Canal",
+            "actions": "Actions"
+        },
+        "status": {
+            "RECEIVED": "Reçue",
+            "PARSED": "Analysée",
+            "ACCEPTED": "Acceptée",
+            "REJECTED": "Refusée"
+        },
+        "actions": {
+            "accept": "Accepter",
+            "reject": "Refuser",
+            "view": "Voir",
+            "acceptSuccess": "Facture acceptée",
+            "acceptError": "Échec de l'acceptation de la facture",
+            "rejectSuccess": "Facture refusée",
+            "rejectError": "Échec du refus de la facture"
+        },
+        "detail": {
+            "title": "Détail de la facture",
+            "invoiceNumber": "Numéro de facture",
+            "issueDate": "Date d'émission",
+            "sellerName": "Vendeur",
+            "sellerTaxId": "Identifiant fiscal du vendeur",
+            "buyerTaxId": "Identifiant fiscal de l'acheteur",
+            "currency": "Devise",
+            "totalNet": "Montant HT",
+            "totalTax": "Montant de la taxe",
+            "totalGross": "Montant TTC",
+            "channel": "Canal",
+            "externalId": "Identifiant externe",
+            "receivedAt": "Reçue le",
+            "downloadRaw": "Télécharger le fichier brut"
+        }
+    },
+    "actions": {
+        "add": "Ajouter"
+    },
+    "compliance": {
+        "description": "Suivez les soumissions de facturation électronique et les déclarations fiscales périodiques sur tous les canaux.",
+        "pipeline": {
+            "actions": {
+                "refresh": "Actualiser"
+            },
+            "columns": {
+                "actions": "Actions",
+                "authorityRefs": "Réf. administration",
+                "channel": "Canal",
+                "document": "Document",
+                "kind": "Nature",
+                "lastEvent": "Dernier événement",
+                "status": "Statut"
+            },
+            "description": "Chaque soumission de facture électronique avec son canal, ses références auprès de l'administration et son dernier événement de cycle de vie.",
+            "direction": {
+                "inbound": "Entrant"
+            },
+            "emptyState": {
+                "description": "Émettez une facture pour commencer à suivre sa soumission ici.",
+                "title": "Aucun document de conformité"
+            },
+            "filters": {
+                "allChannels": "Tous les canaux",
+                "allStatuses": "Tous les statuts"
+            },
+            "messages": {
+                "refreshError": "Échec de l'actualisation du statut",
+                "refreshSuccess": "Statut actualisé"
+            },
+            "title": "File de soumission"
+        },
+        "reports": {
+            "columns": {
+                "createdAt": "Créé le",
+                "kind": "Nature",
+                "period": "Période",
+                "status": "Statut",
+                "submittedAt": "Soumis le",
+                "submittedRef": "Réf. de soumission"
+            },
+            "description": "Déclarations périodiques générées pour les administrations fiscales (e-reporting, SAF-T, OSS…).",
+            "emptyState": "Aucun rapport de conformité généré pour le moment.",
+            "title": "Déclarations"
+        },
+        "title": "Conformité"
+    },
+    "expenses": {
+        "search": {
+            "placeholder": "Rechercher des dépenses..."
+        },
+        "actions": {
+            "add": "Ajouter une dépense",
+            "export": "Exporter en CSV",
+            "cancel": "Annuler",
+            "save": "Enregistrer",
+            "delete": "Supprimer"
+        },
+        "table": {
+            "emptyState": "Aucune dépense pour ce mois",
+            "columns": {
+                "description": "Description",
+                "amount": "Montant",
+                "date": "Date",
+                "notes": "Notes",
+                "actions": "Actions"
+            },
+            "tooltips": {
+                "duplicate": "Dupliquer la dépense",
+                "edit": "Modifier la dépense",
+                "delete": "Supprimer la dépense"
+            }
+        },
+        "upsert": {
+            "title": {
+                "create": "Ajouter une dépense",
+                "edit": "Modifier la dépense"
+            },
+            "form": {
+                "description": {
+                    "label": "Description",
+                    "placeholder": "ex: Fournitures de bureau",
+                    "errors": {
+                        "required": "La description est requise"
+                    }
+                },
+                "amount": {
+                    "label": "Montant",
+                    "placeholder": "0.00",
+                    "errors": {
+                        "required": "Le montant est requis",
+                        "min": "Le montant doit être positif"
+                    }
+                },
+                "currency": {
+                    "label": "Devise"
+                },
+                "date": {
+                    "label": "Date"
+                },
+                "notes": {
+                    "label": "Notes",
+                    "placeholder": "Notes optionnelles"
+                }
+            },
+            "messages": {
+                "addSuccess": "Dépense ajoutée",
+                "addError": "Échec de l'ajout de la dépense",
+                "updateSuccess": "Dépense mise à jour",
+                "updateError": "Échec de la mise à jour de la dépense",
+                "deleteSuccess": "Dépense supprimée",
+                "deleteError": "Échec de la suppression de la dépense",
+                "duplicateSuccess": "Dépense dupliquée à la date d'aujourd'hui",
+                "duplicateError": "Échec de la duplication de la dépense"
+            }
+        },
+        "delete": {
+            "title": "Supprimer la dépense",
+            "description": "Êtes-vous sûr de vouloir supprimer \"{{description}}\" ? Cette action ne peut pas être annulée."
+        }
+    },
+    "noOptions": "Aucune option disponible. Créer un nouveau client.",
+    "documents": {
+        "descriptors": {
+            "invoice": {
+                "label": "Facture",
+                "fields": {
+                    "client": {
+                        "label": "Client"
+                    },
+                    "origin": {
+                        "label": "Document d'origine"
+                    },
+                    "issueDate": {
+                        "label": "Date"
+                    },
+                    "dueDate": {
+                        "label": "Date d'échéance"
+                    },
+                    "currency": {
+                        "label": "Devise"
+                    },
+                    "notes": {
+                        "label": "Remarques"
+                    },
+                    "clientReference": {
+                        "label": "Référence client / n° de commande"
+                    },
+                    "lines": {
+                        "label": "Lignes",
+                        "fields": {
+                            "description": {
+                                "label": "Désignation"
+                            },
+                            "quantity": {
+                                "label": "Quantité"
+                            },
+                            "unit": {
+                                "label": "Unité",
+                                "suggestedValues": {
+                                    "H87": "Pièce",
+                                    "C62": "Unité",
+                                    "HUR": "Heure",
+                                    "DAY": "Jour",
+                                    "WEE": "Semaine",
+                                    "MON": "Mois",
+                                    "ANN": "Année",
+                                    "KGM": "Kilogramme",
+                                    "GRM": "Gramme",
+                                    "LTR": "Litre",
+                                    "MTR": "Mètre",
+                                    "KMT": "Kilomètre",
+                                    "SET": "Lot",
+                                    "BX": "Boîte"
+                                }
+                            },
+                            "unitPrice": {
+                                "label": "Prix unitaire"
+                            },
+                            "vatRate": {
+                                "label": "Taux de TVA"
+                            },
+                            "discountPercent": {
+                                "label": "Remise %"
+                            }
+                        }
+                    }
+                },
+                "actions": {
+                    "save-draft": {
+                        "label": "Enregistrer le brouillon"
+                    },
+                    "send": {
+                        "label": "Envoyer"
+                    },
+                    "cancel": {
+                        "label": "Annuler"
+                    },
+                    "record-payment": {
+                        "label": "Enregistrer un paiement",
+                        "params": {
+                            "amount": {
+                                "label": "Montant"
+                            },
+                            "currency": {
+                                "label": "Devise"
+                            },
+                            "paidAt": {
+                                "label": "Payé le"
+                            },
+                            "method": {
+                                "label": "Moyen de paiement",
+                                "options": {
+                                    "bank_transfer": "Virement bancaire",
+                                    "card": "Carte",
+                                    "cash": "Espèces",
+                                    "other": "Autre"
+                                }
+                            },
+                            "note": {
+                                "label": "Note"
+                            }
+                        }
+                    },
+                    "download-xml": {
+                        "label": "Télécharger le XML normalisé",
+                        "params": {
+                            "syntax": {
+                                "label": "Syntaxe",
+                                "options": {
+                                    "cii": "CII (UN/CEFACT Cross Industry Invoice)",
+                                    "ubl": "UBL 2.1",
+                                    "facturx": "Factur-X (PDF/A-3 avec CII intégré)",
+                                    "fa3": "FA(3) — schéma national KSeF polonais",
+                                    "fatturapa": "FatturaPA — schéma national SdI italien",
+                                    "peppol-bis": "Peppol BIS Billing 3.0",
+                                    "xrechnung": "XRechnung 3.0 (KoSIT, Allemagne)"
+                                }
+                            }
+                        }
+                    },
+                    "export-accounting": {
+                        "label": "Exporter vers la comptabilité"
+                    },
+                    "share-link": {
+                        "label": "Lien de partage"
+                    }
+                },
+                "statuses": {
+                    "draft": "Brouillon",
+                    "sending": "Envoi en cours",
+                    "sent": "Envoyée",
+                    "send_failed": "Échec de l'envoi",
+                    "cancelled": "Annulée"
+                },
+                "widgets": {
+                    "invoice:pending": {
+                        "label": "Factures en attente"
+                    },
+                    "invoice:issued-per-month": {
+                        "label": "Factures émises"
+                    },
+                    "invoice:pending-total:consolidated": {
+                        "label": "Total des factures en attente (consolidé, converti)"
+                    },
+                    "invoice:all": {
+                        "label": "Toutes les factures"
+                    },
+                    "invoice:count": {
+                        "label": "Nombre total de factures"
+                    }
+                }
+            },
+            "quote": {
+                "label": "Devis",
+                "fields": {
+                    "client": {
+                        "label": "Client"
+                    },
+                    "issueDate": {
+                        "label": "Date"
+                    },
+                    "dueDate": {
+                        "label": "Date d'échéance"
+                    },
+                    "currency": {
+                        "label": "Devise"
+                    },
+                    "notes": {
+                        "label": "Remarques"
+                    },
+                    "clientReference": {
+                        "label": "Référence client / n° de commande"
+                    },
+                    "lines": {
+                        "label": "Lignes",
+                        "fields": {
+                            "description": {
+                                "label": "Désignation"
+                            },
+                            "quantity": {
+                                "label": "Quantité"
+                            },
+                            "unit": {
+                                "label": "Unité",
+                                "suggestedValues": {
+                                    "H87": "Pièce",
+                                    "C62": "Unité",
+                                    "HUR": "Heure",
+                                    "DAY": "Jour",
+                                    "WEE": "Semaine",
+                                    "MON": "Mois",
+                                    "ANN": "Année",
+                                    "KGM": "Kilogramme",
+                                    "GRM": "Gramme",
+                                    "LTR": "Litre",
+                                    "MTR": "Mètre",
+                                    "KMT": "Kilomètre",
+                                    "SET": "Lot",
+                                    "BX": "Boîte"
+                                }
+                            },
+                            "unitPrice": {
+                                "label": "Prix unitaire"
+                            },
+                            "vatRate": {
+                                "label": "Taux de TVA"
+                            },
+                            "discountPercent": {
+                                "label": "Remise %"
+                            }
+                        }
+                    }
+                },
+                "actions": {
+                    "save-draft": {
+                        "label": "Enregistrer le brouillon"
+                    },
+                    "send": {
+                        "label": "Envoyer",
+                        "params": {
+                            "recipient": {
+                                "label": "E-mail du destinataire"
+                            }
+                        }
+                    },
+                    "convert-to-invoice": {
+                        "label": "Convertir en facture"
+                    },
+                    "request-deposit": {
+                        "label": "Demander un acompte",
+                        "params": {
+                            "percent": {
+                                "label": "Pourcentage d'acompte"
+                            }
+                        }
+                    },
+                    "request-installments": {
+                        "label": "Générer les factures d'échéancier",
+                        "params": {
+                            "milestones": {
+                                "label": "Échéances",
+                                "fields": {
+                                    "percent": {
+                                        "label": "Pourcentage"
+                                    },
+                                    "dueDate": {
+                                        "label": "Date d'échéance"
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "request-signature": {
+                        "label": "Demander une signature"
+                    },
+                    "share-link": {
+                        "label": "Lien de partage"
+                    }
+                },
+                "statuses": {
+                    "draft": "Brouillon",
+                    "sending": "Envoi en cours",
+                    "sent": "Envoyé",
+                    "send_failed": "Échec de l'envoi",
+                    "signed": "Signé",
+                    "refused": "Refusé"
+                },
+                "widgets": {
+                    "quote:draft": {
+                        "label": "Devis en brouillon"
+                    },
+                    "quote:all": {
+                        "label": "Tous les devis"
+                    },
+                    "quote:sent-count": {
+                        "label": "Devis envoyés"
+                    }
+                }
+            },
+            "credit-note": {
+                "label": "Avoir",
+                "fields": {
+                    "invoice": {
+                        "label": "Facture"
+                    },
+                    "issueDate": {
+                        "label": "Date"
+                    },
+                    "currency": {
+                        "label": "Devise"
+                    },
+                    "notes": {
+                        "label": "Remarques"
+                    },
+                    "correctedLines": {
+                        "label": "Lignes corrigées"
+                    },
+                    "lines": {
+                        "label": "Lignes",
+                        "fields": {
+                            "description": {
+                                "label": "Désignation"
+                            },
+                            "quantity": {
+                                "label": "Quantité"
+                            },
+                            "unit": {
+                                "label": "Unité",
+                                "suggestedValues": {
+                                    "H87": "Pièce",
+                                    "C62": "Unité",
+                                    "HUR": "Heure",
+                                    "DAY": "Jour",
+                                    "WEE": "Semaine",
+                                    "MON": "Mois",
+                                    "ANN": "Année",
+                                    "KGM": "Kilogramme",
+                                    "GRM": "Gramme",
+                                    "LTR": "Litre",
+                                    "MTR": "Mètre",
+                                    "KMT": "Kilomètre",
+                                    "SET": "Lot",
+                                    "BX": "Boîte"
+                                }
+                            },
+                            "unitPrice": {
+                                "label": "Prix unitaire"
+                            },
+                            "vatRate": {
+                                "label": "Taux de TVA"
+                            },
+                            "discountPercent": {
+                                "label": "Remise %"
+                            }
+                        }
+                    }
+                },
+                "actions": {
+                    "save-draft": {
+                        "label": "Enregistrer le brouillon"
+                    },
+                    "send": {
+                        "label": "Envoyer"
+                    },
+                    "share-link": {
+                        "label": "Lien de partage"
+                    }
+                },
+                "statuses": {
+                    "draft": "Brouillon",
+                    "sending": "Envoi en cours",
+                    "sent": "Envoyé",
+                    "send_failed": "Échec de l'envoi"
+                },
+                "widgets": {
+                    "credit-note:all": {
+                        "label": "Tous les avoirs"
+                    }
+                }
+            },
+            "expense": {
+                "label": "Dépense",
+                "fields": {
+                    "description": {
+                        "label": "Description"
+                    },
+                    "amount": {
+                        "label": "Montant"
+                    },
+                    "currency": {
+                        "label": "Devise"
+                    },
+                    "date": {
+                        "label": "Date"
+                    },
+                    "notes": {
+                        "label": "Remarques"
+                    }
+                },
+                "actions": {
+                    "save-draft": {
+                        "label": "Enregistrer"
+                    },
+                    "delete": {
+                        "label": "Supprimer"
+                    }
+                },
+                "statuses": {
+                    "draft": "Brouillon"
+                },
+                "widgets": {
+                    "expense:this-month": {
+                        "label": "Dépenses de ce mois-ci"
+                    },
+                    "expense:this-month:consolidated": {
+                        "label": "Dépenses de ce mois-ci (consolidé, converti)"
+                    },
+                    "expense:all": {
+                        "label": "Toutes les dépenses"
+                    }
+                }
+            },
+            "received-invoice": {
+                "label": "Facture reçue",
+                "fields": {
+                    "supplier": {
+                        "label": "Fournisseur"
+                    },
+                    "supplierClient": {
+                        "label": "Fournisseur lié"
+                    },
+                    "supplierNumber": {
+                        "label": "N° de facture du fournisseur"
+                    },
+                    "issueDate": {
+                        "label": "Date d'émission"
+                    },
+                    "dueDate": {
+                        "label": "Date d'échéance"
+                    },
+                    "currency": {
+                        "label": "Devise"
+                    },
+                    "netAmount": {
+                        "label": "Montant net (hors TVA)"
+                    },
+                    "vatAmount": {
+                        "label": "Montant de la TVA"
+                    },
+                    "grossAmount": {
+                        "label": "Montant brut (TVA incluse)"
+                    },
+                    "lines": {
+                        "label": "Lignes",
+                        "fields": {
+                            "description": {
+                                "label": "Désignation"
+                            },
+                            "quantity": {
+                                "label": "Quantité"
+                            },
+                            "unit": {
+                                "label": "Unité",
+                                "suggestedValues": {
+                                    "H87": "Pièce",
+                                    "C62": "Unité",
+                                    "HUR": "Heure",
+                                    "DAY": "Jour",
+                                    "WEE": "Semaine",
+                                    "MON": "Mois",
+                                    "ANN": "Année",
+                                    "KGM": "Kilogramme",
+                                    "GRM": "Gramme",
+                                    "LTR": "Litre",
+                                    "MTR": "Mètre",
+                                    "KMT": "Kilomètre",
+                                    "SET": "Lot",
+                                    "BX": "Boîte"
+                                }
+                            },
+                            "unitPrice": {
+                                "label": "Prix unitaire (hors TVA)"
+                            },
+                            "vatRate": {
+                                "label": "Taux de TVA"
+                            },
+                            "discountPercent": {
+                                "label": "Remise %"
+                            }
+                        }
+                    }
+                },
+                "actions": {
+                    "receive": {
+                        "label": "Enregistrer"
+                    },
+                    "approve": {
+                        "label": "Approuver"
+                    },
+                    "reject": {
+                        "label": "Rejeter"
+                    },
+                    "delete": {
+                        "label": "Supprimer"
+                    }
+                },
+                "statuses": {
+                    "received": "Reçue",
+                    "approved": "Approuvée",
+                    "rejected": "Rejetée"
+                },
+                "widgets": {
+                    "received-invoice:pending-count": {
+                        "label": "Factures reçues en attente de revue"
+                    },
+                    "received-invoice:pending-amount:consolidated": {
+                        "label": "Factures reçues en attente (consolidé, converti)"
+                    }
+                }
+            }
+        },
+        "custom": {
+            "receivedInvoiceUpload": {
+                "ocrPending": "Lecture du document en cours… les champs se rempliront une fois terminé. Vous pouvez déjà commencer à saisir."
+            }
+        },
+        "form": {
+            "messages": {
+                "clientIncomplete": "Il manque {{fields}} pour {{client}}. Complétez le client avant de valider ou d'envoyer cette facture.",
+                "clientIncompleteAction": "Modifier le client",
+                "clientIncompleteField_address": "l'adresse",
+                "clientIncompleteField_city": "la ville",
+                "invoiceIdentifiersMissing": "Ajoutez {{fields}} avant de valider ou d'envoyer cette facture.",
+                "invoiceIdentifierMissingSeller": "{{label}} (votre entreprise)",
+                "invoiceIdentifierMissingBuyer": "{{label}} (client)",
+                "invoiceIdentifiersEditCompany": "Modifier l'entreprise"
+            }
+        }
+    }
+}

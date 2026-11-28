@@ -1,0 +1,4 @@
+{
+  "reason": "Geprüfte deutsche Lehnwörter, Eigennamen, technische Formate, Beispiele und reine Platzhalter; keine englischen Sätze.",
+  "values": ["(optional)", "0000-0000", "ATCUD", "ATCUD (Portugal)", "Beta", "CII", "CII (UN/CEFACT Cross Industry Invoice)", "CII (UN/CEFACT)", "Chorus Pro", "Code", "Cookies", "Dashboard", "Details", "Details (JSON)", "Deutsch", "Digital", "Factur-X (PDF/A-3)", "Format", "IBAN", "IdTrasmittente", "Import", "KSeF", "Link", "Logo", "Marketing", "NIP", "Name", "Option", "PartyID", "Peppol", "Peppol BIS Billing 3.0", "Port", "SSO", "Set", "Sistema di Interscambio (SdI)", "Status", "Syntax", "System", "Team", "Test", "Text", "UBL", "UBL 2.1", "Webhooks", "XRechnung", "ZUGFeRD", "acme.com", "exchangerate-api.com", "h", "https://example.com", "{{amount}} {{currency}}", "{{current}}/{{total}} · {{label}}", "{{from}} → {{to}}", "{{label}}", "{{label}} #{{id}}", "{{sign}}{{value}} {{unit}}", "{{version}}"]
+}
