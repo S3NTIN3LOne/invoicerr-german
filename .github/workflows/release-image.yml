@@ -1,0 +1,24 @@
+name: Attach verified Docker image to release
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  packages: read
+jobs:
+  export:
+    if: github.repository == 'S3NTIN3LOne/invoicerr-german'
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Export published image and attach to release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          printf '%s' "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          image=ghcr.io/s3ntin3lone/invoicerr-german@sha256:465f17d53317cbbbc60e6cd5349ec1d3334efc7a702b3b202efa8aba8a8880c1
+          docker pull --platform linux/amd64 "$image"
+          docker tag "$image" invoicerr-local:v2.0.0-alpha.6-de.1
+          test "$(docker image inspect --format '{{.Architecture}}' invoicerr-local:v2.0.0-alpha.6-de.1)" = amd64
+          docker save invoicerr-local:v2.0.0-alpha.6-de.1 | gzip > invoicerr-v2.0.0-alpha.6-de.1-linux-amd64.tar.gz
+          sha256sum invoicerr-v2.0.0-alpha.6-de.1-linux-amd64.tar.gz > SHA256SUMS
+          gh release upload v2.0.0-alpha.6-de.1 invoicerr-v2.0.0-alpha.6-de.1-linux-amd64.tar.gz SHA256SUMS --repo "$GITHUB_REPOSITORY"
