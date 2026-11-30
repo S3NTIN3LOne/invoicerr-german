@@ -4277,6 +4277,27 @@
                     },
                     "invoice:count": {
                         "label": "Rechnungen insgesamt"
+                    },
+                    "invoice:overdue-total": {
+                        "label": "Summe überfälliger Rechnungen"
+                    },
+                    "invoice:pending-total": {
+                        "label": "Summe offener Rechnungen"
+                    },
+                    "invoice:issued-this-month": {
+                        "label": "Diesen Monat in Rechnung gestellt"
+                    },
+                    "invoice:issued-in-period": {
+                        "label": "Im Zeitraum in Rechnung gestellt"
+                    },
+                    "invoice:collected-this-month": {
+                        "label": "Diesen Monat vereinnahmt"
+                    },
+                    "invoice:collected-in-period": {
+                        "label": "Im Zeitraum vereinnahmt"
+                    },
+                    "invoice:collected:consolidated": {
+                        "label": "Vereinnahmt (zusammengefasst, umgerechnet)"
                     }
                 }
             },
@@ -4443,6 +4464,9 @@
                     },
                     "quote:sent-count": {
                         "label": "Gesendete Angebote"
+                    },
+                    "quote:open-count": {
+                        "label": "Offene Angebote"
                     }
                 }
             },
@@ -4630,6 +4654,12 @@
                     },
                     "expense:all": {
                         "label": "Alle Ausgaben"
+                    },
+                    "expense:in-period": {
+                        "label": "Ausgaben im Zeitraum"
+                    },
+                    "expense:in-period:consolidated": {
+                        "label": "Ausgaben im Zeitraum (zusammengefasst, umgerechnet)"
                     }
                 }
             },
@@ -4772,6 +4802,9 @@
                     },
                     "received-invoice:pending-amount:consolidated": {
                         "label": "Offene Eingangsrechnungen (zusammengefasst, umgerechnet)"
+                    },
+                    "received-invoice:pending-amount": {
+                        "label": "Offene Eingangsrechnungen"
                     }
                 }
             },
@@ -6053,6 +6086,35 @@
             "last3Months": "Letzte 3 Monate",
             "last12Months": "Letzte 12 Monate",
             "allTime": "Gesamter Zeitraum"
+        },
+        "nativeColumns": {
+            "invoice:all": {
+                "issueDate": "Ausstellungsdatum",
+                "dueDate": "Fälligkeitsdatum",
+                "status": "Status",
+                "currency": "Währung",
+                "total": "Gesamt",
+                "outstanding": "Offener Betrag"
+            },
+            "quote:all": {
+                "issueDate": "Ausstellungsdatum",
+                "dueDate": "Fälligkeitsdatum",
+                "status": "Status",
+                "currency": "Währung",
+                "total": "Gesamt (inkl. Umsatzsteuer)"
+            },
+            "credit-note:all": {
+                "issueDate": "Ausstellungsdatum",
+                "invoice": "Rechnung",
+                "currency": "Währung"
+            },
+            "expense:all": {
+                "date": "Datum",
+                "description": "Beschreibung",
+                "category": "Kategorie",
+                "amount": "Betrag",
+                "currency": "Währung"
+            }
         }
     },
     "actions": {

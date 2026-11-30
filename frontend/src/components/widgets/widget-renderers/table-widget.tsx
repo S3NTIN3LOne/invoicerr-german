@@ -24,10 +24,12 @@ import type { WidgetRendererProps } from "./registry"
  *  (`clientPortal.quotes.optionCount`, `pages/portal/index.tsx`) rather than adding a second one. */
 function TableCellValue({
   columnKey,
+  typeId,
   value,
   optionsCount,
 }: {
   columnKey: string
+  typeId: string
   value: string | number | undefined
   optionsCount?: number
 }) {
@@ -37,7 +39,7 @@ function TableCellValue({
   }
   if (value === undefined || value === null || value === "") return <span>—</span>
   if (columnKey === "status" && typeof value === "string") {
-    return <DocumentStatusBadge status={value} />
+    return <DocumentStatusBadge status={value} label={t(`documents.descriptors.${typeId}.statuses.${value}`, { defaultValue: value })} />
   }
   if (typeof value === "number") {
     return <span className="amount tabular-nums">{value.toLocaleString()}</span>
@@ -69,7 +71,7 @@ export function TableWidgetRenderer({ widget }: WidgetRendererProps) {
               <TableRow>
                 {table.columns.map((column) => (
                   <TableHead key={column.key}>
-                    {column.label}
+                    {t(`widgets.nativeColumns.${table.id}.${column.key}`, { defaultValue: column.label, nsSeparator: false })}
                     <AmountBasisCaption
                       basis={column.basis}
                       dataCy={`widget-${table.id}-${column.key}-basis`}
@@ -89,6 +91,7 @@ export function TableWidgetRenderer({ widget }: WidgetRendererProps) {
                       <WidgetValue>
                         <TableCellValue
                           columnKey={column.key}
+                          typeId={table.id.split(":")[0]}
                           value={row[column.key]}
                           optionsCount={typeof row.optionsCount === "number" ? row.optionsCount : undefined}
                         />

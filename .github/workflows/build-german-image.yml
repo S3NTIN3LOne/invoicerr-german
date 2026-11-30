@@ -13,15 +13,15 @@ jobs:
       - name: Check translations
         run: python3 check-de.py
       - name: Build
-        run: docker build --platform linux/amd64 -f Dockerfile.de -t invoicerr-local:v2.0.0-alpha.6-de.1 .
+        run: docker build --platform linux/amd64 -f Dockerfile.de -t invoicerr-local:v2.0.0-alpha.6-de.2 .
       - name: Check image
         run: |
-          test "$(docker image inspect --format '{{.Architecture}}' invoicerr-local:v2.0.0-alpha.6-de.1)" = amd64
-          docker run --rm --network none --entrypoint /bin/sh invoicerr-local:v2.0.0-alpha.6-de.1 -ec 'test -s /usr/share/nginx/html/index.html; test -s /usr/share/nginx/html/sw.js; test -s /usr/share/nginx/backend/src/main.js; grep -rl "Rechnungskorrektur" /usr/share/nginx/html/assets >/dev/null'
+          test "$(docker image inspect --format '{{.Architecture}}' invoicerr-local:v2.0.0-alpha.6-de.2)" = amd64
+          docker run --rm --network none --entrypoint /bin/sh invoicerr-local:v2.0.0-alpha.6-de.2 -ec 'test -s /usr/share/nginx/html/index.html; test -s /usr/share/nginx/html/sw.js; test -s /usr/share/nginx/backend/src/main.js; grep -rl "Rechnungskorrektur" /usr/share/nginx/html/assets >/dev/null'
       - name: Publish
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           printf '%s' "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
-          docker tag invoicerr-local:v2.0.0-alpha.6-de.1 ghcr.io/s3ntin3lone/invoicerr-german:v2.0.0-alpha.6-de.1
-          docker push ghcr.io/s3ntin3lone/invoicerr-german:v2.0.0-alpha.6-de.1
+          docker tag invoicerr-local:v2.0.0-alpha.6-de.2 ghcr.io/s3ntin3lone/invoicerr-german:v2.0.0-alpha.6-de.2
+          docker push ghcr.io/s3ntin3lone/invoicerr-german:v2.0.0-alpha.6-de.2

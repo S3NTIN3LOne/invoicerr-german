@@ -1555,6 +1555,35 @@
       "last3Months": "Last 3 months",
       "last12Months": "Last 12 months",
       "allTime": "All time"
+    },
+    "nativeColumns": {
+      "invoice:all": {
+        "issueDate": "Issue date",
+        "dueDate": "Due date",
+        "status": "Status",
+        "currency": "Currency",
+        "total": "Total",
+        "outstanding": "Outstanding"
+      },
+      "quote:all": {
+        "issueDate": "Issue date",
+        "dueDate": "Due date",
+        "status": "Status",
+        "currency": "Currency",
+        "total": "Total (incl. VAT)"
+      },
+      "credit-note:all": {
+        "issueDate": "Issue date",
+        "invoice": "Invoice",
+        "currency": "Currency"
+      },
+      "expense:all": {
+        "date": "Date",
+        "description": "Description",
+        "category": "Category",
+        "amount": "Amount",
+        "currency": "Currency"
+      }
     }
   },
   "articles": {
@@ -4611,6 +4640,27 @@
           },
           "invoice:count": {
             "label": "Total invoices"
+          },
+          "invoice:overdue-total": {
+            "label": "Overdue invoices total"
+          },
+          "invoice:pending-total": {
+            "label": "Pending invoices total"
+          },
+          "invoice:issued-this-month": {
+            "label": "Invoiced this month"
+          },
+          "invoice:issued-in-period": {
+            "label": "Invoiced in period"
+          },
+          "invoice:collected-this-month": {
+            "label": "Collected this month"
+          },
+          "invoice:collected-in-period": {
+            "label": "Collected in period"
+          },
+          "invoice:collected:consolidated": {
+            "label": "Collected (consolidated, converted)"
           }
         }
       },
@@ -4777,6 +4827,9 @@
           },
           "quote:sent-count": {
             "label": "Quotes sent"
+          },
+          "quote:open-count": {
+            "label": "Open quotes"
           }
         }
       },
@@ -4964,6 +5017,12 @@
           },
           "expense:all": {
             "label": "All expenses"
+          },
+          "expense:in-period": {
+            "label": "Expenses in period"
+          },
+          "expense:in-period:consolidated": {
+            "label": "Expenses in period (consolidated, converted)"
           }
         }
       },
@@ -5106,6 +5165,9 @@
           },
           "received-invoice:pending-amount:consolidated": {
             "label": "Received invoices pending (consolidated, converted)"
+          },
+          "received-invoice:pending-amount": {
+            "label": "Received invoices pending"
           }
         }
       },

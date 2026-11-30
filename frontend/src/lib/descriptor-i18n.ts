@@ -72,7 +72,7 @@ import type { Widget } from "@/components/widgets/types"
  * out, kept intentionally loose (not the full generic `TFunction`) so this module stays framework-
  * light and a unit test can hand it a plain function with no i18next instance at all.
  */
-export type DescriptorTranslator = (key: string, options?: { defaultValue?: string }) => string
+export type DescriptorTranslator = (key: string, options?: { defaultValue?: string; nsSeparator?: false }) => string
 
 /** A field path (e.g. `["lines", "description"]` for a row subfield) rendered as descriptors/
  *  types.ts's own nesting: an 'array' field's row subfields sit under a `fields` key one level down,
@@ -223,7 +223,13 @@ export function descriptorStatusLabel(
  */
 export function descriptorWidgetLabel(t: DescriptorTranslator, widgetId: string, rawLabel: string): string {
   const typeId = widgetId.split(":")[0]
-  return t(`documents.descriptors.${typeId}.widgets.${widgetId}.label`, { defaultValue: rawLabel })
+  // Currency variants are native widget families, not i18next namespaces.
+  const currency = widgetId.match(/^(invoice:(?:pending-total|overdue-total|issued-this-month|issued-in-period|collected-this-month|collected-in-period)|expense:(?:this-month|in-period)|received-invoice:pending-amount):([A-Z]{3})$/)
+  if (currency) {
+    const translated = t(`documents.descriptors.${typeId}.widgets.${currency[1]}.label`, { defaultValue: "", nsSeparator: false })
+    if (translated) return `${translated} (${currency[2]})`
+  }
+  return t(`documents.descriptors.${typeId}.widgets.${widgetId}.label`, { defaultValue: rawLabel, nsSeparator: false })
 }
 
 // ---- whole-tree translations — what the query hooks actually call -----------------------------

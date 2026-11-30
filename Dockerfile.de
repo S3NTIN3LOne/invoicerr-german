@@ -8,5 +8,5 @@ RUN npm run build
 # v2.0.0-alpha.6, verified linux/amd64 manifest; original backend and migrations.
 FROM ghcr.io/invoicerr-app/invoicerr@sha256:1152c409bc55cf6b0e98c5dbe592366bebce4ba0b7bc01779591e832dede8bc6
 COPY --from=frontend-builder --chown=0:0 /app/dist/ /usr/share/nginx/html/
-LABEL local.invoicerr.translation.version="v2.0.0-alpha.6-de.1" \
+LABEL local.invoicerr.translation.version="v2.0.0-alpha.6-de.2" \
       local.invoicerr.upstream.revision="a481eae3a33b0b1e85f608cf7ee46b94c4fcf506"
