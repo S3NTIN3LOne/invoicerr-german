@@ -1,0 +1,12 @@
+{
+  "image": "ghcr.io/s3ntin3lone/invoicerr-german:v2.0.0-alpha.6-de.1",
+  "digest": "sha256:465f17d53317cbbbc60e6cd5349ec1d3334efc7a702b3b202efa8aba8a8880c1",
+  "platform": "linux/amd64",
+  "upstreamCommit": "a481eae3a33b0b1e85f608cf7ee46b94c4fcf506",
+  "runtimeBase": "ghcr.io/invoicerr-app/invoicerr@sha256:1152c409bc55cf6b0e98c5dbe592366bebce4ba0b7bc01779591e832dede8bc6",
+  "workflow": "https://github.com/S3NTIN3LOne/invoicerr-german/actions/runs/46200901620",
+  "build": "success",
+  "publication": "success",
+  "checks": ["translation completeness", "amd64 architecture", "index.html", "sw.js", "original backend main.js present", "German translation text in compiled assets"],
+  "fullApplicationTestWithDatabase": false
+}

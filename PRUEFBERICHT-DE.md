@@ -1,5 +1,9 @@
 # Deutsche Katalogübersetzung – aktueller Prüfstand
 
+## Docker-Ergebnis (ersetzt frühere Angaben zu offenen Imagearbeiten)
+
+Das Image `ghcr.io/s3ntin3lone/invoicerr-german:v2.0.0-alpha.6-de.1` wurde in GitHub Actions erfolgreich für linux/amd64 gebaut, geprüft und veröffentlicht. Verifizierter Registry-Digest: `sha256:465f17d53317cbbbc60e6cd5349ec1d3334efc7a702b3b202efa8aba8a8880c1`. Einzelheiten und Prüfumfang in IMAGE-RESULT.json. Kein vollständiger Anwendungstest mit Datenbank; der Container-Dateitest verwendet keinen Netzwerkzugriff. Eine Installationsanleitung wurde auf Wunsch nicht erstellt.
+
 Die 2729 katalogisierten Lücken sind geschlossen: 3684 von 3684 englischen Blatt-Einträgen haben eine deutsche Entsprechung. Zusätzlich wurden 78 zuvor identische englische Texte übersetzt und einzelne vorhandene Übersetzungen berichtigt (Sie-Anrede, Rechnungskorrektur, Registrierungskennung). Die 276 zusätzlichen deutschen Altschlüssel bleiben erhalten. Ihre vollständige Verwendungsprüfung steht weiterhin aus.
 
 100 identische Einträge sind bewusst erhalten und über `identical-de.json` nachvollziehbar zugelassen: unter anderem Status, Name, Dashboard, Produktnamen, E-Rechnungsformate, technische Beispiele und reine Platzhalter. `GLOSSAR-DE.md` dokumentiert die Fachbegriffe.
